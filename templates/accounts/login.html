@@ -1,0 +1,49 @@
+{% load static %}<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập | MB - KHCN Workspace</title>
+  <link rel="icon" type="image/png" href="{% static 'img/favicon.png' %}">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <div class="login-page">
+    <section class="login-hero">
+      <img class="hero-star" src="{% static 'img/mb-star.png' %}" alt="">
+      <div class="flex" style="gap:14px"><img class="hero-logo" src="{% static 'img/mb-logo-white.png' %}" alt="MB - Ngân hàng TMCP Quân đội"><span style="border-left:1px solid rgba(255,255,255,.3);padding-left:14px;font-weight:600">KHCN Workspace</span></div>
+      <div>
+        <h1>Hệ thống hỗ trợ xử lý công việc cho chuyên viên khách hàng cá nhân</h1>
+        <p>Quản lý tập trung khách hàng, nghiệp vụ, hồ sơ, công việc, cảnh báo và KPI trên cùng một không gian làm việc.</p>
+        <ul>
+          <li><span>①</span>Hồ sơ khách hàng 360° và tóm tắt bằng AI</li>
+          <li><span>②</span>Theo dõi trạng thái nghiệp vụ và chứng từ</li>
+          <li><span>③</span>Việc cần làm hôm nay, nhắc việc, cảnh báo</li>
+          <li><span>④</span>Theo dõi và dự báo tiến độ KPI</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="login-form-wrap">
+      <form class="login-form" method="post" novalidate>
+        {% csrf_token %}
+        <img class="form-logo" src="{% static 'img/mb-logo.png' %}" alt="MB">
+        <h2>Đăng nhập</h2>
+        <p class="muted">Dành cho chuyên viên Phòng Khách hàng cá nhân</p>
+        <div class="field">
+          <label for="username">Tên đăng nhập</label>
+          <input class="input{% if errors.username %} invalid{% endif %}" id="username" name="username" value="{{ username }}" autocomplete="username" placeholder="Nhập tên đăng nhập">
+          <div class="err">{{ errors.username }}</div>
+        </div>
+        <div class="field">
+          <label for="password">Mật khẩu</label>
+          <input class="input{% if errors.password %} invalid{% endif %}" id="password" name="password" type="password" autocomplete="current-password" placeholder="••••••">
+          <div class="err">{{ errors.password }}</div>
+        </div>
+        <div class="err" style="margin-bottom:10px">{{ errors.login }}{% for m in messages %}<span class="muted">{{ m }}</span>{% endfor %}</div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;padding:11px" type="submit">Đăng nhập</button>
+      </form>
+    </section>
+  </div>
+</body>
+</html>

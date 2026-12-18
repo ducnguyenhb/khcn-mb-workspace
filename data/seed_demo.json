@@ -1,0 +1,5834 @@
+{
+ "_version": 1,
+ "_seededAt": "2026-11-03T04:40:53.960Z",
+ "chuyenVien": [
+  {
+   "maCV": "CV001",
+   "hoTen": "Trần Thu Hà",
+   "tenDangNhap": "cv.ha",
+   "matKhau": "123456",
+   "chucVu": "Chuyên viên KHCN",
+   "capDo": "Chuyên viên chính",
+   "phongBan": "Phòng KHCN - CN Hai Bà Trưng",
+   "email": "ha.tt@demo.local",
+   "trangThai": "Hoạt động"
+  },
+  {
+   "maCV": "CV002",
+   "hoTen": "Lê Quang Minh",
+   "tenDangNhap": "cv.minh",
+   "matKhau": "123456",
+   "chucVu": "Chuyên viên KHCN",
+   "capDo": "Chuyên viên",
+   "phongBan": "Phòng KHCN - CN Hai Bà Trưng",
+   "email": "minh.lq@demo.local",
+   "trangThai": "Hoạt động"
+  }
+ ],
+ "khachHang": [
+  {
+   "maKH": "KH000001",
+   "hoTen": "Nguyễn Văn An",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1988-06-08",
+   "cccd": "032595128419",
+   "soDienThoai": "0917283161",
+   "email": "an1@email.com",
+   "diaChi": "Số 52 Bà Triệu, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Kinh doanh tự do",
+   "phanKhuc": "Ưu tiên",
+   "maCV": "CV001",
+   "ngayTao": "2025-09-01"
+  },
+  {
+   "maKH": "KH000002",
+   "hoTen": "Trần Thị Bình",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1996-01-26",
+   "cccd": "022990626079",
+   "soDienThoai": "0951579968",
+   "email": "binh2@email.com",
+   "diaChi": "Số 68 Đại Cồ Việt, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Kinh doanh tự do",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2023-07-10"
+  },
+  {
+   "maKH": "KH000003",
+   "hoTen": "Lê Hoàng Cường",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1985-11-04",
+   "cccd": "041969253624",
+   "soDienThoai": "0927272309",
+   "email": "cuong3@email.com",
+   "diaChi": "Số 112 Minh Khai, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Kế toán",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2026-03-12"
+  },
+  {
+   "maKH": "KH000004",
+   "hoTen": "Phạm Thu Dung",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1983-11-10",
+   "cccd": "038672105565",
+   "soDienThoai": "0987561389",
+   "email": "dung4@email.com",
+   "diaChi": "Số 55 Đại Cồ Việt, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Kỹ sư phần mềm",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2024-05-11"
+  },
+  {
+   "maKH": "KH000005",
+   "hoTen": "Hoàng Minh Đạt",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1989-09-09",
+   "cccd": "043628827912",
+   "soDienThoai": "0942202020",
+   "email": "dat5@email.com",
+   "diaChi": "Số 18 Bà Triệu, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Giáo viên",
+   "phanKhuc": "Ưu tiên",
+   "maCV": "CV001",
+   "ngayTao": "2024-01-19"
+  },
+  {
+   "maKH": "KH000006",
+   "hoTen": "Vũ Thị Hạnh",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1978-12-03",
+   "cccd": "078649749907",
+   "soDienThoai": "0999647485",
+   "email": "hanh6@email.com",
+   "diaChi": "Số 93 Phố Huế, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Nhân viên văn phòng",
+   "phanKhuc": "Ưu tiên",
+   "maCV": "CV001",
+   "ngayTao": "2025-03-16"
+  },
+  {
+   "maKH": "KH000007",
+   "hoTen": "Đỗ Quang Huy",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1980-11-21",
+   "cccd": "028311533559",
+   "soDienThoai": "0946881973",
+   "email": "huy7@email.com",
+   "diaChi": "Số 51 Bạch Mai, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Kiến trúc sư",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2023-12-09"
+  },
+  {
+   "maKH": "KH000008",
+   "hoTen": "Bùi Thanh Hương",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1992-03-22",
+   "cccd": "012937815403",
+   "soDienThoai": "0910361511",
+   "email": "huong8@email.com",
+   "diaChi": "Số 75 Thanh Nhàn, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Nhân viên văn phòng",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2025-07-14"
+  },
+  {
+   "maKH": "KH000009",
+   "hoTen": "Ngô Đức Khánh",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1981-03-27",
+   "cccd": "053548517852",
+   "soDienThoai": "0921219221",
+   "email": "khanh9@email.com",
+   "diaChi": "Số 76 Lê Thanh Nghị, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Kỹ sư phần mềm",
+   "phanKhuc": "Ưu tiên",
+   "maCV": "CV001",
+   "ngayTao": "2026-02-03"
+  },
+  {
+   "maKH": "KH000010",
+   "hoTen": "Đặng Thị Lan",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1991-11-06",
+   "cccd": "040944652490",
+   "soDienThoai": "0935010464",
+   "email": "lan10@email.com",
+   "diaChi": "Số 176 Đại Cồ Việt, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Kỹ sư phần mềm",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2024-10-18"
+  },
+  {
+   "maKH": "KH000011",
+   "hoTen": "Phan Văn Long",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1996-04-23",
+   "cccd": "043279999608",
+   "soDienThoai": "0979015367",
+   "email": "long11@email.com",
+   "diaChi": "Số 189 Phố Huế, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Nhân viên văn phòng",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2025-03-05"
+  },
+  {
+   "maKH": "KH000012",
+   "hoTen": "Trịnh Thị Mai",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1971-11-27",
+   "cccd": "066654929856",
+   "soDienThoai": "0920211153",
+   "email": "mai12@email.com",
+   "diaChi": "Số 11 Lò Đúc, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Luật sư",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2023-04-09"
+  },
+  {
+   "maKH": "KH000013",
+   "hoTen": "Lý Quốc Nam",
+   "gioiTinh": "Nam",
+   "ngaySinh": "2001-02-06",
+   "cccd": "058531371182",
+   "soDienThoai": "0953507689",
+   "email": "nam13@email.com",
+   "diaChi": "Số 113 Lò Đúc, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Chủ cửa hàng",
+   "phanKhuc": "Ưu tiên",
+   "maCV": "CV001",
+   "ngayTao": "2023-09-22"
+  },
+  {
+   "maKH": "KH000014",
+   "hoTen": "Đinh Thị Ngọc",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1983-06-02",
+   "cccd": "043833033622",
+   "soDienThoai": "0948591299",
+   "email": "ngoc14@email.com",
+   "diaChi": "Số 159 Kim Ngưu, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Công chức",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2024-10-22"
+  },
+  {
+   "maKH": "KH000015",
+   "hoTen": "Mai Văn Phúc",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1983-11-03",
+   "cccd": "035567331922",
+   "soDienThoai": "0920694926",
+   "email": "phuc15@email.com",
+   "diaChi": "Số 51 Minh Khai, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Công chức",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2026-02-01"
+  },
+  {
+   "maKH": "KH000016",
+   "hoTen": "Cao Thị Quỳnh",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1997-11-03",
+   "cccd": "082908998802",
+   "soDienThoai": "0958862441",
+   "email": "quynh16@email.com",
+   "diaChi": "Số 187 Bạch Mai, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Nhân viên văn phòng",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2024-02-29"
+  },
+  {
+   "maKH": "KH000017",
+   "hoTen": "Tạ Minh Sơn",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1969-10-17",
+   "cccd": "030442657976",
+   "soDienThoai": "0941642055",
+   "email": "son17@email.com",
+   "diaChi": "Số 118 Phố Huế, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Kỹ sư phần mềm",
+   "phanKhuc": "Ưu tiên",
+   "maCV": "CV001",
+   "ngayTao": "2026-07-02"
+  },
+  {
+   "maKH": "KH000018",
+   "hoTen": "Hồ Thị Thảo",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1991-06-28",
+   "cccd": "099564431356",
+   "soDienThoai": "0976143628",
+   "email": "thao18@email.com",
+   "diaChi": "Số 15 Bạch Mai, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Luật sư",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2026-06-04"
+  },
+  {
+   "maKH": "KH000019",
+   "hoTen": "Lương Văn Tuấn",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1984-02-22",
+   "cccd": "015339856119",
+   "soDienThoai": "0912547238",
+   "email": "tuan19@email.com",
+   "diaChi": "Số 144 Lê Thanh Nghị, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Bác sĩ",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2023-05-31"
+  },
+  {
+   "maKH": "KH000020",
+   "hoTen": "Dương Thị Uyên",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1981-10-20",
+   "cccd": "091764365328",
+   "soDienThoai": "0930216351",
+   "email": "uyen20@email.com",
+   "diaChi": "Số 18 Thanh Nhàn, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Hưu trí",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2026-07-12"
+  },
+  {
+   "maKH": "KH000021",
+   "hoTen": "Chu Văn Vinh",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1976-11-03",
+   "cccd": "089991749806",
+   "soDienThoai": "0959636848",
+   "email": "vinh21@email.com",
+   "diaChi": "Số 11 Thanh Nhàn, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Bác sĩ",
+   "phanKhuc": "Ưu tiên",
+   "maCV": "CV001",
+   "ngayTao": "2026-04-12"
+  },
+  {
+   "maKH": "KH000022",
+   "hoTen": "Kiều Thị Xuân",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1975-08-11",
+   "cccd": "027938969180",
+   "soDienThoai": "0956212662",
+   "email": "xuan22@email.com",
+   "diaChi": "Số 99 Kim Ngưu, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Kế toán",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV001",
+   "ngayTao": "2023-12-15"
+  },
+  {
+   "maKH": "KH000023",
+   "hoTen": "Tô Hải Yến",
+   "gioiTinh": "Nữ",
+   "ngaySinh": "1991-03-20",
+   "cccd": "040693202681",
+   "soDienThoai": "0911167528",
+   "email": "yen23@email.com",
+   "diaChi": "Số 67 Trần Khát Chân, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Hưu trí",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV002",
+   "ngayTao": "2025-07-26"
+  },
+  {
+   "maKH": "KH000024",
+   "hoTen": "Nguyễn Đức Thắng",
+   "gioiTinh": "Nam",
+   "ngaySinh": "1975-06-09",
+   "cccd": "087181699360",
+   "soDienThoai": "0956840324",
+   "email": "thang24@email.com",
+   "diaChi": "Số 33 Trần Khát Chân, Hai Bà Trưng, Hà Nội",
+   "ngheNghiep": "Hưu trí",
+   "phanKhuc": "Thông thường",
+   "maCV": "CV002",
+   "ngayTao": "2026-08-22"
+  }
+ ],
+ "taiKhoan": [
+  {
+   "soTK": "05344651360",
+   "maKH": "KH000001",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 710000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2025-09-01"
+  },
+  {
+   "soTK": "07510868491",
+   "maKH": "KH000001",
+   "loai": "Tài khoản ngoại tệ USD",
+   "tienTe": "USD",
+   "soDu": 23000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2025-09-01"
+  },
+  {
+   "soTK": "07720179590",
+   "maKH": "KH000002",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 166000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2023-07-10"
+  },
+  {
+   "soTK": "01476978850",
+   "maKH": "KH000003",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 156000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-03-12"
+  },
+  {
+   "soTK": "03023692010",
+   "maKH": "KH000004",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 13000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2024-05-11"
+  },
+  {
+   "soTK": "03213840600",
+   "maKH": "KH000005",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 2022000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2024-01-19"
+  },
+  {
+   "soTK": "03763628001",
+   "maKH": "KH000005",
+   "loai": "Tài khoản ngoại tệ USD",
+   "tienTe": "USD",
+   "soDu": 13000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2024-01-19"
+  },
+  {
+   "soTK": "02651385980",
+   "maKH": "KH000006",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 2209000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2025-03-16"
+  },
+  {
+   "soTK": "06739220681",
+   "maKH": "KH000006",
+   "loai": "Tài khoản ngoại tệ USD",
+   "tienTe": "USD",
+   "soDu": 14000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2025-03-16"
+  },
+  {
+   "soTK": "07218780270",
+   "maKH": "KH000007",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 248000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2023-12-09"
+  },
+  {
+   "soTK": "06930974620",
+   "maKH": "KH000008",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 59000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2025-07-14"
+  },
+  {
+   "soTK": "06778016150",
+   "maKH": "KH000009",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 2425000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-02-03"
+  },
+  {
+   "soTK": "07980819821",
+   "maKH": "KH000009",
+   "loai": "Tài khoản ngoại tệ USD",
+   "tienTe": "USD",
+   "soDu": 40000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-02-03"
+  },
+  {
+   "soTK": "09868140540",
+   "maKH": "KH000010",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 59000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2024-10-18"
+  },
+  {
+   "soTK": "08851761550",
+   "maKH": "KH000011",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 216000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2025-03-05"
+  },
+  {
+   "soTK": "04433928910",
+   "maKH": "KH000012",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 33000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2023-04-09"
+  },
+  {
+   "soTK": "03258751920",
+   "maKH": "KH000013",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 1471000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2023-09-22"
+  },
+  {
+   "soTK": "06617524891",
+   "maKH": "KH000013",
+   "loai": "Tài khoản ngoại tệ USD",
+   "tienTe": "USD",
+   "soDu": 4000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2023-09-22"
+  },
+  {
+   "soTK": "09854857140",
+   "maKH": "KH000014",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 69000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2024-10-22"
+  },
+  {
+   "soTK": "07619957320",
+   "maKH": "KH000015",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 196000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-02-01"
+  },
+  {
+   "soTK": "03549751280",
+   "maKH": "KH000016",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 67000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2024-02-29"
+  },
+  {
+   "soTK": "07750989020",
+   "maKH": "KH000017",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 321000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-07-02"
+  },
+  {
+   "soTK": "03868710191",
+   "maKH": "KH000017",
+   "loai": "Tài khoản ngoại tệ USD",
+   "tienTe": "USD",
+   "soDu": 8000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-07-02"
+  },
+  {
+   "soTK": "08275217980",
+   "maKH": "KH000018",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 206000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-06-04"
+  },
+  {
+   "soTK": "06549131160",
+   "maKH": "KH000019",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 84000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2023-05-31"
+  },
+  {
+   "soTK": "08066355220",
+   "maKH": "KH000020",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 212000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-07-12"
+  },
+  {
+   "soTK": "06282352130",
+   "maKH": "KH000021",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 1944000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-04-12"
+  },
+  {
+   "soTK": "04689477721",
+   "maKH": "KH000021",
+   "loai": "Tài khoản ngoại tệ USD",
+   "tienTe": "USD",
+   "soDu": 30000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-04-12"
+  },
+  {
+   "soTK": "05876443210",
+   "maKH": "KH000022",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 17000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2023-12-15"
+  },
+  {
+   "soTK": "04525153290",
+   "maKH": "KH000023",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 196000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2025-07-26"
+  },
+  {
+   "soTK": "07311842290",
+   "maKH": "KH000024",
+   "loai": "Tài khoản thanh toán VND",
+   "tienTe": "VND",
+   "soDu": 156000000,
+   "trangThai": "Hoạt động",
+   "ngayMo": "2026-08-22"
+  }
+ ],
+ "giaoDich": [
+  {
+   "maGD": "GD0000001",
+   "soTK": "05344651360",
+   "maKH": "KH000001",
+   "ngay": "2026-10-27T10:47:00.000Z",
+   "soTien": -32000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000002",
+   "soTK": "05344651360",
+   "maKH": "KH000001",
+   "ngay": "2026-10-21T05:13:00.000Z",
+   "soTien": -1000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000003",
+   "soTK": "05344651360",
+   "maKH": "KH000001",
+   "ngay": "2026-11-01T07:13:00.000Z",
+   "soTien": 38000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000004",
+   "soTK": "05344651360",
+   "maKH": "KH000001",
+   "ngay": "2026-10-21T06:35:00.000Z",
+   "soTien": -9000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000005",
+   "soTK": "05344651360",
+   "maKH": "KH000001",
+   "ngay": "2026-11-01T07:07:00.000Z",
+   "soTien": 34000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000006",
+   "soTK": "05344651360",
+   "maKH": "KH000001",
+   "ngay": "2026-10-25T03:01:00.000Z",
+   "soTien": -15000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000007",
+   "soTK": "07720179590",
+   "maKH": "KH000002",
+   "ngay": "2026-10-22T07:29:00.000Z",
+   "soTien": 31000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000008",
+   "soTK": "07720179590",
+   "maKH": "KH000002",
+   "ngay": "2026-10-23T07:12:00.000Z",
+   "soTien": 34000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000009",
+   "soTK": "07720179590",
+   "maKH": "KH000002",
+   "ngay": "2026-10-16T05:04:00.000Z",
+   "soTien": 24000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000010",
+   "soTK": "07720179590",
+   "maKH": "KH000002",
+   "ngay": "2026-10-31T01:44:00.000Z",
+   "soTien": -13000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000011",
+   "soTK": "07720179590",
+   "maKH": "KH000002",
+   "ngay": "2026-10-31T03:50:00.000Z",
+   "soTien": 37000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000012",
+   "soTK": "07720179590",
+   "maKH": "KH000002",
+   "ngay": "2026-10-25T10:56:00.000Z",
+   "soTien": 1000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000013",
+   "soTK": "01476978850",
+   "maKH": "KH000003",
+   "ngay": "2026-10-22T07:28:00.000Z",
+   "soTien": -34000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000014",
+   "soTK": "01476978850",
+   "maKH": "KH000003",
+   "ngay": "2026-10-14T09:01:00.000Z",
+   "soTien": 12000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000015",
+   "soTK": "01476978850",
+   "maKH": "KH000003",
+   "ngay": "2026-10-13T01:19:00.000Z",
+   "soTien": -11000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000016",
+   "soTK": "01476978850",
+   "maKH": "KH000003",
+   "ngay": "2026-11-03T03:42:00.000Z",
+   "soTien": 8000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000017",
+   "soTK": "01476978850",
+   "maKH": "KH000003",
+   "ngay": "2026-10-21T08:56:00.000Z",
+   "soTien": 40000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000018",
+   "soTK": "01476978850",
+   "maKH": "KH000003",
+   "ngay": "2026-10-14T08:00:00.000Z",
+   "soTien": -40000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000019",
+   "soTK": "03023692010",
+   "maKH": "KH000004",
+   "ngay": "2026-10-25T03:12:00.000Z",
+   "soTien": -39000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000020",
+   "soTK": "03023692010",
+   "maKH": "KH000004",
+   "ngay": "2026-10-13T08:59:00.000Z",
+   "soTien": 27000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000021",
+   "soTK": "03023692010",
+   "maKH": "KH000004",
+   "ngay": "2026-10-19T07:02:00.000Z",
+   "soTien": -15000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000022",
+   "soTK": "03023692010",
+   "maKH": "KH000004",
+   "ngay": "2026-11-01T01:25:00.000Z",
+   "soTien": -25000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000023",
+   "soTK": "03023692010",
+   "maKH": "KH000004",
+   "ngay": "2026-10-24T02:37:00.000Z",
+   "soTien": 27000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000024",
+   "soTK": "03023692010",
+   "maKH": "KH000004",
+   "ngay": "2026-11-03T08:53:00.000Z",
+   "soTien": -35000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000025",
+   "soTK": "03213840600",
+   "maKH": "KH000005",
+   "ngay": "2026-10-11T08:47:00.000Z",
+   "soTien": 39000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000026",
+   "soTK": "03213840600",
+   "maKH": "KH000005",
+   "ngay": "2026-10-30T09:10:00.000Z",
+   "soTien": -39000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000027",
+   "soTK": "03213840600",
+   "maKH": "KH000005",
+   "ngay": "2026-10-26T02:46:00.000Z",
+   "soTien": 5000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000028",
+   "soTK": "03213840600",
+   "maKH": "KH000005",
+   "ngay": "2026-11-01T02:02:00.000Z",
+   "soTien": -4000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000029",
+   "soTK": "03213840600",
+   "maKH": "KH000005",
+   "ngay": "2026-11-02T08:06:00.000Z",
+   "soTien": -7000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000030",
+   "soTK": "03213840600",
+   "maKH": "KH000005",
+   "ngay": "2026-10-20T07:43:00.000Z",
+   "soTien": -6000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000031",
+   "soTK": "02651385980",
+   "maKH": "KH000006",
+   "ngay": "2026-10-13T02:19:00.000Z",
+   "soTien": 12000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000032",
+   "soTK": "02651385980",
+   "maKH": "KH000006",
+   "ngay": "2026-10-17T09:14:00.000Z",
+   "soTien": -39000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000033",
+   "soTK": "02651385980",
+   "maKH": "KH000006",
+   "ngay": "2026-10-15T03:49:00.000Z",
+   "soTien": 27000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000034",
+   "soTK": "02651385980",
+   "maKH": "KH000006",
+   "ngay": "2026-11-02T03:31:00.000Z",
+   "soTien": -14000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000035",
+   "soTK": "02651385980",
+   "maKH": "KH000006",
+   "ngay": "2026-10-20T09:16:00.000Z",
+   "soTien": -35000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000036",
+   "soTK": "02651385980",
+   "maKH": "KH000006",
+   "ngay": "2026-10-14T04:13:00.000Z",
+   "soTien": -17000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000037",
+   "soTK": "07218780270",
+   "maKH": "KH000007",
+   "ngay": "2026-10-19T05:13:00.000Z",
+   "soTien": 32000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000038",
+   "soTK": "07218780270",
+   "maKH": "KH000007",
+   "ngay": "2026-10-18T06:52:00.000Z",
+   "soTien": 26000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000039",
+   "soTK": "07218780270",
+   "maKH": "KH000007",
+   "ngay": "2026-11-03T07:25:00.000Z",
+   "soTien": 8000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000040",
+   "soTK": "07218780270",
+   "maKH": "KH000007",
+   "ngay": "2026-10-09T07:41:00.000Z",
+   "soTien": 18000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000041",
+   "soTK": "07218780270",
+   "maKH": "KH000007",
+   "ngay": "2026-10-23T01:07:00.000Z",
+   "soTien": -39000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000042",
+   "soTK": "07218780270",
+   "maKH": "KH000007",
+   "ngay": "2026-11-01T03:09:00.000Z",
+   "soTien": 29000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000043",
+   "soTK": "06930974620",
+   "maKH": "KH000008",
+   "ngay": "2026-10-22T07:06:00.000Z",
+   "soTien": 29000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000044",
+   "soTK": "06930974620",
+   "maKH": "KH000008",
+   "ngay": "2026-11-03T04:56:00.000Z",
+   "soTien": -17000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000045",
+   "soTK": "06930974620",
+   "maKH": "KH000008",
+   "ngay": "2026-10-09T01:42:00.000Z",
+   "soTien": -22000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000046",
+   "soTK": "06930974620",
+   "maKH": "KH000008",
+   "ngay": "2026-10-16T06:50:00.000Z",
+   "soTien": 23000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000047",
+   "soTK": "06930974620",
+   "maKH": "KH000008",
+   "ngay": "2026-10-30T09:00:00.000Z",
+   "soTien": -2000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000048",
+   "soTK": "06930974620",
+   "maKH": "KH000008",
+   "ngay": "2026-11-02T03:09:00.000Z",
+   "soTien": 23000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000049",
+   "soTK": "06778016150",
+   "maKH": "KH000009",
+   "ngay": "2026-10-26T02:00:00.000Z",
+   "soTien": 18000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000050",
+   "soTK": "06778016150",
+   "maKH": "KH000009",
+   "ngay": "2026-11-02T01:29:00.000Z",
+   "soTien": 13000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000051",
+   "soTK": "06778016150",
+   "maKH": "KH000009",
+   "ngay": "2026-10-25T02:11:00.000Z",
+   "soTien": -40000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000052",
+   "soTK": "06778016150",
+   "maKH": "KH000009",
+   "ngay": "2026-10-18T01:22:00.000Z",
+   "soTien": -14000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000053",
+   "soTK": "06778016150",
+   "maKH": "KH000009",
+   "ngay": "2026-10-21T01:25:00.000Z",
+   "soTien": -3000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000054",
+   "soTK": "06778016150",
+   "maKH": "KH000009",
+   "ngay": "2026-11-02T10:26:00.000Z",
+   "soTien": -20000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000055",
+   "soTK": "09868140540",
+   "maKH": "KH000010",
+   "ngay": "2026-10-28T01:30:00.000Z",
+   "soTien": 12000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000056",
+   "soTK": "09868140540",
+   "maKH": "KH000010",
+   "ngay": "2026-10-29T01:49:00.000Z",
+   "soTien": 15000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000057",
+   "soTK": "09868140540",
+   "maKH": "KH000010",
+   "ngay": "2026-10-28T10:41:00.000Z",
+   "soTien": 32000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000058",
+   "soTK": "09868140540",
+   "maKH": "KH000010",
+   "ngay": "2026-10-27T07:10:00.000Z",
+   "soTien": -29000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000059",
+   "soTK": "09868140540",
+   "maKH": "KH000010",
+   "ngay": "2026-10-29T05:03:00.000Z",
+   "soTien": -33000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000060",
+   "soTK": "09868140540",
+   "maKH": "KH000010",
+   "ngay": "2026-10-26T07:56:00.000Z",
+   "soTien": -23000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000061",
+   "soTK": "08851761550",
+   "maKH": "KH000011",
+   "ngay": "2026-11-03T04:11:00.000Z",
+   "soTien": 23000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000062",
+   "soTK": "08851761550",
+   "maKH": "KH000011",
+   "ngay": "2026-10-25T05:51:00.000Z",
+   "soTien": -17000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000063",
+   "soTK": "08851761550",
+   "maKH": "KH000011",
+   "ngay": "2026-10-28T09:17:00.000Z",
+   "soTien": -25000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000064",
+   "soTK": "08851761550",
+   "maKH": "KH000011",
+   "ngay": "2026-10-09T03:14:00.000Z",
+   "soTien": 19000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000065",
+   "soTK": "08851761550",
+   "maKH": "KH000011",
+   "ngay": "2026-10-31T09:39:00.000Z",
+   "soTien": -14000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000066",
+   "soTK": "08851761550",
+   "maKH": "KH000011",
+   "ngay": "2026-10-24T07:02:00.000Z",
+   "soTien": 38000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000067",
+   "soTK": "04433928910",
+   "maKH": "KH000012",
+   "ngay": "2026-10-25T03:13:00.000Z",
+   "soTien": 31000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000068",
+   "soTK": "04433928910",
+   "maKH": "KH000012",
+   "ngay": "2026-10-31T10:46:00.000Z",
+   "soTien": -30000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000069",
+   "soTK": "04433928910",
+   "maKH": "KH000012",
+   "ngay": "2026-10-15T09:28:00.000Z",
+   "soTien": 30000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000070",
+   "soTK": "04433928910",
+   "maKH": "KH000012",
+   "ngay": "2026-10-18T01:53:00.000Z",
+   "soTien": -29000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000071",
+   "soTK": "04433928910",
+   "maKH": "KH000012",
+   "ngay": "2026-10-26T04:05:00.000Z",
+   "soTien": 32000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000072",
+   "soTK": "04433928910",
+   "maKH": "KH000012",
+   "ngay": "2026-10-29T08:48:00.000Z",
+   "soTien": -13000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000073",
+   "soTK": "03258751920",
+   "maKH": "KH000013",
+   "ngay": "2026-10-27T02:50:00.000Z",
+   "soTien": 40000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000074",
+   "soTK": "03258751920",
+   "maKH": "KH000013",
+   "ngay": "2026-10-18T05:05:00.000Z",
+   "soTien": 15000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000075",
+   "soTK": "03258751920",
+   "maKH": "KH000013",
+   "ngay": "2026-10-22T01:33:00.000Z",
+   "soTien": -14000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000076",
+   "soTK": "03258751920",
+   "maKH": "KH000013",
+   "ngay": "2026-10-10T04:30:00.000Z",
+   "soTien": 24000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000077",
+   "soTK": "03258751920",
+   "maKH": "KH000013",
+   "ngay": "2026-10-09T07:21:00.000Z",
+   "soTien": -32000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000078",
+   "soTK": "03258751920",
+   "maKH": "KH000013",
+   "ngay": "2026-10-19T10:07:00.000Z",
+   "soTien": -11000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000079",
+   "soTK": "09854857140",
+   "maKH": "KH000014",
+   "ngay": "2026-10-15T01:14:00.000Z",
+   "soTien": -9000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000080",
+   "soTK": "09854857140",
+   "maKH": "KH000014",
+   "ngay": "2026-10-20T02:06:00.000Z",
+   "soTien": 35000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000081",
+   "soTK": "09854857140",
+   "maKH": "KH000014",
+   "ngay": "2026-10-09T08:59:00.000Z",
+   "soTien": 37000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000082",
+   "soTK": "09854857140",
+   "maKH": "KH000014",
+   "ngay": "2026-10-31T06:46:00.000Z",
+   "soTien": 37000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000083",
+   "soTK": "09854857140",
+   "maKH": "KH000014",
+   "ngay": "2026-10-10T09:21:00.000Z",
+   "soTien": 16000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000084",
+   "soTK": "09854857140",
+   "maKH": "KH000014",
+   "ngay": "2026-10-31T03:31:00.000Z",
+   "soTien": 16000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000085",
+   "soTK": "07619957320",
+   "maKH": "KH000015",
+   "ngay": "2026-11-03T09:24:00.000Z",
+   "soTien": 12000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000086",
+   "soTK": "07619957320",
+   "maKH": "KH000015",
+   "ngay": "2026-10-23T01:15:00.000Z",
+   "soTien": -6000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000087",
+   "soTK": "07619957320",
+   "maKH": "KH000015",
+   "ngay": "2026-10-18T03:22:00.000Z",
+   "soTien": 28000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000088",
+   "soTK": "07619957320",
+   "maKH": "KH000015",
+   "ngay": "2026-10-24T03:42:00.000Z",
+   "soTien": -20000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000089",
+   "soTK": "07619957320",
+   "maKH": "KH000015",
+   "ngay": "2026-10-19T05:06:00.000Z",
+   "soTien": -38000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000090",
+   "soTK": "07619957320",
+   "maKH": "KH000015",
+   "ngay": "2026-10-15T07:29:00.000Z",
+   "soTien": 1000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000091",
+   "soTK": "03549751280",
+   "maKH": "KH000016",
+   "ngay": "2026-10-13T08:09:00.000Z",
+   "soTien": -36000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000092",
+   "soTK": "03549751280",
+   "maKH": "KH000016",
+   "ngay": "2026-10-26T01:43:00.000Z",
+   "soTien": -21000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000093",
+   "soTK": "03549751280",
+   "maKH": "KH000016",
+   "ngay": "2026-10-16T04:18:00.000Z",
+   "soTien": 39000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000094",
+   "soTK": "03549751280",
+   "maKH": "KH000016",
+   "ngay": "2026-11-01T06:47:00.000Z",
+   "soTien": 32000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000095",
+   "soTK": "03549751280",
+   "maKH": "KH000016",
+   "ngay": "2026-10-12T05:48:00.000Z",
+   "soTien": -40000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000096",
+   "soTK": "03549751280",
+   "maKH": "KH000016",
+   "ngay": "2026-10-11T08:48:00.000Z",
+   "soTien": -9000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000097",
+   "soTK": "07750989020",
+   "maKH": "KH000017",
+   "ngay": "2026-10-31T02:28:00.000Z",
+   "soTien": -38000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000098",
+   "soTK": "07750989020",
+   "maKH": "KH000017",
+   "ngay": "2026-10-22T03:26:00.000Z",
+   "soTien": -34000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000099",
+   "soTK": "07750989020",
+   "maKH": "KH000017",
+   "ngay": "2026-10-28T10:41:00.000Z",
+   "soTien": 22000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000100",
+   "soTK": "07750989020",
+   "maKH": "KH000017",
+   "ngay": "2026-10-29T08:21:00.000Z",
+   "soTien": -3000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000101",
+   "soTK": "07750989020",
+   "maKH": "KH000017",
+   "ngay": "2026-10-11T04:31:00.000Z",
+   "soTien": 30000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000102",
+   "soTK": "07750989020",
+   "maKH": "KH000017",
+   "ngay": "2026-11-02T10:10:00.000Z",
+   "soTien": -15000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000103",
+   "soTK": "08275217980",
+   "maKH": "KH000018",
+   "ngay": "2026-10-25T10:49:00.000Z",
+   "soTien": -14000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000104",
+   "soTK": "08275217980",
+   "maKH": "KH000018",
+   "ngay": "2026-10-09T08:09:00.000Z",
+   "soTien": -34000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000105",
+   "soTK": "08275217980",
+   "maKH": "KH000018",
+   "ngay": "2026-10-31T01:37:00.000Z",
+   "soTien": 32000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000106",
+   "soTK": "08275217980",
+   "maKH": "KH000018",
+   "ngay": "2026-10-13T06:55:00.000Z",
+   "soTien": 2000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000107",
+   "soTK": "08275217980",
+   "maKH": "KH000018",
+   "ngay": "2026-10-25T06:46:00.000Z",
+   "soTien": 5000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000108",
+   "soTK": "08275217980",
+   "maKH": "KH000018",
+   "ngay": "2026-10-25T05:12:00.000Z",
+   "soTien": -8000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000109",
+   "soTK": "06549131160",
+   "maKH": "KH000019",
+   "ngay": "2026-10-25T03:04:00.000Z",
+   "soTien": -21000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000110",
+   "soTK": "06549131160",
+   "maKH": "KH000019",
+   "ngay": "2026-10-15T02:30:00.000Z",
+   "soTien": -33000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000111",
+   "soTK": "06549131160",
+   "maKH": "KH000019",
+   "ngay": "2026-10-30T02:30:00.000Z",
+   "soTien": -34000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000112",
+   "soTK": "06549131160",
+   "maKH": "KH000019",
+   "ngay": "2026-10-18T09:08:00.000Z",
+   "soTien": 37000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000113",
+   "soTK": "06549131160",
+   "maKH": "KH000019",
+   "ngay": "2026-10-10T07:50:00.000Z",
+   "soTien": -9000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000114",
+   "soTK": "06549131160",
+   "maKH": "KH000019",
+   "ngay": "2026-10-29T09:40:00.000Z",
+   "soTien": -32000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000115",
+   "soTK": "08066355220",
+   "maKH": "KH000020",
+   "ngay": "2026-10-24T09:29:00.000Z",
+   "soTien": -4000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000116",
+   "soTK": "08066355220",
+   "maKH": "KH000020",
+   "ngay": "2026-10-29T03:52:00.000Z",
+   "soTien": 31000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000117",
+   "soTK": "08066355220",
+   "maKH": "KH000020",
+   "ngay": "2026-10-21T02:35:00.000Z",
+   "soTien": -21000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000118",
+   "soTK": "08066355220",
+   "maKH": "KH000020",
+   "ngay": "2026-10-14T04:53:00.000Z",
+   "soTien": -24000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000119",
+   "soTK": "08066355220",
+   "maKH": "KH000020",
+   "ngay": "2026-10-12T03:14:00.000Z",
+   "soTien": -30000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000120",
+   "soTK": "08066355220",
+   "maKH": "KH000020",
+   "ngay": "2026-10-13T07:07:00.000Z",
+   "soTien": 28000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000121",
+   "soTK": "06282352130",
+   "maKH": "KH000021",
+   "ngay": "2026-10-18T05:24:00.000Z",
+   "soTien": 32000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000122",
+   "soTK": "06282352130",
+   "maKH": "KH000021",
+   "ngay": "2026-10-20T07:56:00.000Z",
+   "soTien": 35000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000123",
+   "soTK": "06282352130",
+   "maKH": "KH000021",
+   "ngay": "2026-10-15T04:00:00.000Z",
+   "soTien": 2000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000124",
+   "soTK": "06282352130",
+   "maKH": "KH000021",
+   "ngay": "2026-10-22T09:47:00.000Z",
+   "soTien": -27000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000125",
+   "soTK": "06282352130",
+   "maKH": "KH000021",
+   "ngay": "2026-10-23T04:32:00.000Z",
+   "soTien": -4000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000126",
+   "soTK": "06282352130",
+   "maKH": "KH000021",
+   "ngay": "2026-10-18T05:15:00.000Z",
+   "soTien": 38000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000127",
+   "soTK": "05876443210",
+   "maKH": "KH000022",
+   "ngay": "2026-10-17T06:01:00.000Z",
+   "soTien": -40000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000128",
+   "soTK": "05876443210",
+   "maKH": "KH000022",
+   "ngay": "2026-10-30T10:40:00.000Z",
+   "soTien": -39000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000129",
+   "soTK": "05876443210",
+   "maKH": "KH000022",
+   "ngay": "2026-10-23T06:41:00.000Z",
+   "soTien": 27000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000130",
+   "soTK": "05876443210",
+   "maKH": "KH000022",
+   "ngay": "2026-10-27T10:08:00.000Z",
+   "soTien": -27000000,
+   "noiDung": "Chuyển khoản"
+  },
+  {
+   "maGD": "GD0000131",
+   "soTK": "05876443210",
+   "maKH": "KH000022",
+   "ngay": "2026-10-16T06:24:00.000Z",
+   "soTien": -34000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000132",
+   "soTK": "05876443210",
+   "maKH": "KH000022",
+   "ngay": "2026-10-13T08:45:00.000Z",
+   "soTien": 21000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000133",
+   "soTK": "04525153290",
+   "maKH": "KH000023",
+   "ngay": "2026-10-19T10:11:00.000Z",
+   "soTien": 26000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000134",
+   "soTK": "04525153290",
+   "maKH": "KH000023",
+   "ngay": "2026-10-10T08:19:00.000Z",
+   "soTien": 8000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000135",
+   "soTK": "04525153290",
+   "maKH": "KH000023",
+   "ngay": "2026-10-12T06:33:00.000Z",
+   "soTien": 20000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000136",
+   "soTK": "04525153290",
+   "maKH": "KH000023",
+   "ngay": "2026-10-12T09:37:00.000Z",
+   "soTien": 13000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000137",
+   "soTK": "04525153290",
+   "maKH": "KH000023",
+   "ngay": "2026-10-17T06:27:00.000Z",
+   "soTien": 9000000,
+   "noiDung": "Nhận lương"
+  },
+  {
+   "maGD": "GD0000138",
+   "soTK": "04525153290",
+   "maKH": "KH000023",
+   "ngay": "2026-11-03T03:45:00.000Z",
+   "soTien": 23000000,
+   "noiDung": "Nhận chuyển khoản"
+  },
+  {
+   "maGD": "GD0000139",
+   "soTK": "07311842290",
+   "maKH": "KH000024",
+   "ngay": "2026-10-21T03:04:00.000Z",
+   "soTien": 27000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000140",
+   "soTK": "07311842290",
+   "maKH": "KH000024",
+   "ngay": "2026-10-20T09:11:00.000Z",
+   "soTien": -3000000,
+   "noiDung": "Rút tiền ATM"
+  },
+  {
+   "maGD": "GD0000141",
+   "soTK": "07311842290",
+   "maKH": "KH000024",
+   "ngay": "2026-10-16T01:41:00.000Z",
+   "soTien": -37000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD0000142",
+   "soTK": "07311842290",
+   "maKH": "KH000024",
+   "ngay": "2026-10-30T06:27:00.000Z",
+   "soTien": 39000000,
+   "noiDung": "Nộp tiền mặt"
+  },
+  {
+   "maGD": "GD0000143",
+   "soTK": "07311842290",
+   "maKH": "KH000024",
+   "ngay": "2026-10-27T05:05:00.000Z",
+   "soTien": -2000000,
+   "noiDung": "Thanh toán thẻ"
+  },
+  {
+   "maGD": "GD0000144",
+   "soTK": "07311842290",
+   "maKH": "KH000024",
+   "ngay": "2026-10-31T03:59:00.000Z",
+   "soTien": -11000000,
+   "noiDung": "Thanh toán hóa đơn"
+  },
+  {
+   "maGD": "GD9000001",
+   "soTK": "05344651360",
+   "maKH": "KH000001",
+   "ngay": "2026-11-02T07:20:00.000Z",
+   "soTien": -850000000,
+   "noiDung": "Chuyển khoản sang ngân hàng khác"
+  },
+  {
+   "maGD": "GD9000002",
+   "soTK": "07218780270",
+   "maKH": "KH000007",
+   "ngay": "2026-11-03T03:05:00.000Z",
+   "soTien": 1200000000,
+   "noiDung": "Nhận tiền chuyển nhượng BĐS"
+  }
+ ],
+ "tienGui": [
+  {
+   "maSo": "TK000001",
+   "maKH": "KH000001",
+   "soTien": 2300000000,
+   "kyHan": 6,
+   "laiSuat": 4.9,
+   "ngayGui": "2026-05-04",
+   "ngayDaoHan": "2026-11-05",
+   "hinhThucDaoHan": "Tự động tái tục gốc + lãi",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000002",
+   "maKH": "KH000001",
+   "soTien": 1600000000,
+   "kyHan": 13,
+   "laiSuat": 5.6,
+   "ngayGui": "2026-07-20",
+   "ngayDaoHan": "2027-08-21",
+   "hinhThucDaoHan": "Tự động tái tục gốc",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000003",
+   "maKH": "KH000003",
+   "soTien": 500000000,
+   "kyHan": 12,
+   "laiSuat": 5.4,
+   "ngayGui": "2026-04-29",
+   "ngayDaoHan": "2027-04-30",
+   "hinhThucDaoHan": "Tự động tái tục gốc",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000004",
+   "maKH": "KH000004",
+   "soTien": 400000000,
+   "kyHan": 12,
+   "laiSuat": 5.4,
+   "ngayGui": "2025-11-14",
+   "ngayDaoHan": "2026-11-15",
+   "hinhThucDaoHan": "Tự động tái tục gốc + lãi",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000005",
+   "maKH": "KH000005",
+   "soTien": 2600000000,
+   "kyHan": 1,
+   "laiSuat": 3.5,
+   "ngayGui": "2026-10-07",
+   "ngayDaoHan": "2026-11-08",
+   "hinhThucDaoHan": "Tất toán khi đáo hạn",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000006",
+   "maKH": "KH000005",
+   "soTien": 2800000000,
+   "kyHan": 6,
+   "laiSuat": 4.9,
+   "ngayGui": "2026-05-26",
+   "ngayDaoHan": "2026-11-27",
+   "hinhThucDaoHan": "Tự động tái tục gốc + lãi",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000007",
+   "maKH": "KH000006",
+   "soTien": 2900000000,
+   "kyHan": 1,
+   "laiSuat": 3.5,
+   "ngayGui": "2027-01-15",
+   "ngayDaoHan": "2027-02-16",
+   "hinhThucDaoHan": "Tự động tái tục gốc + lãi",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000008",
+   "maKH": "KH000006",
+   "soTien": 900000000,
+   "kyHan": 3,
+   "laiSuat": 3.8,
+   "ngayGui": "2027-01-09",
+   "ngayDaoHan": "2027-04-10",
+   "hinhThucDaoHan": "Tất toán khi đáo hạn",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000009",
+   "maKH": "KH000007",
+   "soTien": 300000000,
+   "kyHan": 6,
+   "laiSuat": 4.9,
+   "ngayGui": "2026-05-03",
+   "ngayDaoHan": "2026-11-04",
+   "hinhThucDaoHan": "Tự động tái tục gốc",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000010",
+   "maKH": "KH000009",
+   "soTien": 1900000000,
+   "kyHan": 1,
+   "laiSuat": 3.5,
+   "ngayGui": "2027-05-10",
+   "ngayDaoHan": "2027-06-11",
+   "hinhThucDaoHan": "Tất toán khi đáo hạn",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000011",
+   "maKH": "KH000009",
+   "soTien": 1600000000,
+   "kyHan": 12,
+   "laiSuat": 5.4,
+   "ngayGui": "2026-02-27",
+   "ngayDaoHan": "2027-02-28",
+   "hinhThucDaoHan": "Tự động tái tục gốc + lãi",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000012",
+   "maKH": "KH000010",
+   "soTien": 300000000,
+   "kyHan": 1,
+   "laiSuat": 3.5,
+   "ngayGui": "2027-01-08",
+   "ngayDaoHan": "2027-02-09",
+   "hinhThucDaoHan": "Tự động tái tục gốc + lãi",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000013",
+   "maKH": "KH000012",
+   "soTien": 500000000,
+   "kyHan": 12,
+   "laiSuat": 5.4,
+   "ngayGui": "2026-04-28",
+   "ngayDaoHan": "2027-04-29",
+   "hinhThucDaoHan": "Tự động tái tục gốc",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000014",
+   "maKH": "KH000013",
+   "soTien": 1900000000,
+   "kyHan": 13,
+   "laiSuat": 5.6,
+   "ngayGui": "2025-10-09",
+   "ngayDaoHan": "2026-11-10",
+   "hinhThucDaoHan": "Tất toán khi đáo hạn",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000015",
+   "maKH": "KH000013",
+   "soTien": 2000000000,
+   "kyHan": 13,
+   "laiSuat": 5.6,
+   "ngayGui": "2026-05-23",
+   "ngayDaoHan": "2027-06-24",
+   "hinhThucDaoHan": "Tự động tái tục gốc + lãi",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000016",
+   "maKH": "KH000015",
+   "soTien": 500000000,
+   "kyHan": 3,
+   "laiSuat": 3.8,
+   "ngayGui": "2026-09-24",
+   "ngayDaoHan": "2026-12-25",
+   "hinhThucDaoHan": "Tất toán khi đáo hạn",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000017",
+   "maKH": "KH000016",
+   "soTien": 500000000,
+   "kyHan": 3,
+   "laiSuat": 3.8,
+   "ngayGui": "2026-09-03",
+   "ngayDaoHan": "2026-12-04",
+   "hinhThucDaoHan": "Tự động tái tục gốc",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000018",
+   "maKH": "KH000018",
+   "soTien": 200000000,
+   "kyHan": 6,
+   "laiSuat": 4.9,
+   "ngayGui": "2026-07-30",
+   "ngayDaoHan": "2027-01-31",
+   "hinhThucDaoHan": "Tự động tái tục gốc + lãi",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000019",
+   "maKH": "KH000019",
+   "soTien": 200000000,
+   "kyHan": 13,
+   "laiSuat": 5.6,
+   "ngayGui": "2026-05-25",
+   "ngayDaoHan": "2027-06-26",
+   "hinhThucDaoHan": "Tự động tái tục gốc + lãi",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000020",
+   "maKH": "KH000021",
+   "soTien": 900000000,
+   "kyHan": 13,
+   "laiSuat": 5.6,
+   "ngayGui": "2026-07-07",
+   "ngayDaoHan": "2027-08-08",
+   "hinhThucDaoHan": "Tự động tái tục gốc",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000021",
+   "maKH": "KH000021",
+   "soTien": 1500000000,
+   "kyHan": 3,
+   "laiSuat": 3.8,
+   "ngayGui": "2026-12-28",
+   "ngayDaoHan": "2027-03-29",
+   "hinhThucDaoHan": "Tự động tái tục gốc + lãi",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000022",
+   "maKH": "KH000022",
+   "soTien": 800000000,
+   "kyHan": 6,
+   "laiSuat": 4.9,
+   "ngayGui": "2026-05-31",
+   "ngayDaoHan": "2026-12-01",
+   "hinhThucDaoHan": "Tự động tái tục gốc",
+   "trangThai": "Đang hiệu lực"
+  },
+  {
+   "maSo": "TK000023",
+   "maKH": "KH000024",
+   "soTien": 400000000,
+   "kyHan": 12,
+   "laiSuat": 5.4,
+   "ngayGui": "2025-12-21",
+   "ngayDaoHan": "2026-12-22",
+   "hinhThucDaoHan": "Tất toán khi đáo hạn",
+   "trangThai": "Đang hiệu lực"
+  }
+ ],
+ "khoanVay": [
+  {
+   "maKV": "KV000001",
+   "maKH": "KH000002",
+   "loai": "Vay mua nhà",
+   "soTienVay": 2500000000,
+   "duNo": 1450000000,
+   "laiSuat": 7.8,
+   "thoiHan": 240,
+   "ngayGiaiNgan": "2024-09-28",
+   "ngayTraKyToi": "2026-11-07",
+   "soTienKyToi": 41700000,
+   "trangThai": "Trong hạn"
+  },
+  {
+   "maKV": "KV000002",
+   "maKH": "KH000004",
+   "loai": "Vay tiêu dùng",
+   "soTienVay": 300000000,
+   "duNo": 164000000,
+   "laiSuat": 9.5,
+   "thoiHan": 60,
+   "ngayGiaiNgan": "2025-10-12",
+   "ngayTraKyToi": "2026-11-01",
+   "soTienKyToi": 5000000,
+   "trangThai": "Quá hạn"
+  },
+  {
+   "maKV": "KV000003",
+   "maKH": "KH000008",
+   "loai": "Vay mua ô tô",
+   "soTienVay": 650000000,
+   "duNo": 482000000,
+   "laiSuat": 9.5,
+   "thoiHan": 60,
+   "ngayGiaiNgan": "2024-07-08",
+   "ngayTraKyToi": "2026-11-15",
+   "soTienKyToi": 10800000,
+   "trangThai": "Trong hạn"
+  },
+  {
+   "maKV": "KV000004",
+   "maKH": "KH000011",
+   "loai": "Vay tiêu dùng",
+   "soTienVay": 150000000,
+   "duNo": 122000000,
+   "laiSuat": 9.5,
+   "thoiHan": 60,
+   "ngayGiaiNgan": "2025-02-21",
+   "ngayTraKyToi": "2026-11-06",
+   "soTienKyToi": 2500000,
+   "trangThai": "Trong hạn"
+  },
+  {
+   "maKV": "KV000005",
+   "maKH": "KH000014",
+   "loai": "Vay mua nhà",
+   "soTienVay": 1800000000,
+   "duNo": 1598000000,
+   "laiSuat": 7.8,
+   "thoiHan": 240,
+   "ngayGiaiNgan": "2025-01-27",
+   "ngayTraKyToi": "2026-11-23",
+   "soTienKyToi": 30000000,
+   "trangThai": "Trong hạn"
+  },
+  {
+   "maKV": "KV000006",
+   "maKH": "KH000018",
+   "loai": "Vay sản xuất kinh doanh",
+   "soTienVay": 500000000,
+   "duNo": 442000000,
+   "laiSuat": 9.5,
+   "thoiHan": 60,
+   "ngayGiaiNgan": "2024-12-25",
+   "ngayTraKyToi": "2026-11-12",
+   "soTienKyToi": 8300000,
+   "trangThai": "Trong hạn"
+  }
+ ],
+ "the": [
+  {
+   "soThe": "9704 **** **** 5875",
+   "maKH": "KH000001",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2030-08-04"
+  },
+  {
+   "soThe": "4890 **** **** 4766",
+   "maKH": "KH000001",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Platinum",
+   "hanMuc": 200000000,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2029-08-08"
+  },
+  {
+   "soThe": "4890 **** **** 9417",
+   "maKH": "KH000002",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Classic",
+   "hanMuc": 50000000,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2027-05-27"
+  },
+  {
+   "soThe": "9704 **** **** 9668",
+   "maKH": "KH000003",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2030-10-14"
+  },
+  {
+   "soThe": "9704 **** **** 4751",
+   "maKH": "KH000005",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2029-07-23"
+  },
+  {
+   "soThe": "4890 **** **** 5504",
+   "maKH": "KH000005",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Platinum",
+   "hanMuc": 200000000,
+   "trangThai": "Tạm khóa",
+   "ngayHetHan": "2027-08-05"
+  },
+  {
+   "soThe": "9704 **** **** 8104",
+   "maKH": "KH000006",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2028-11-18"
+  },
+  {
+   "soThe": "4890 **** **** 6360",
+   "maKH": "KH000006",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Platinum",
+   "hanMuc": 200000000,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2029-08-03"
+  },
+  {
+   "soThe": "9704 **** **** 3139",
+   "maKH": "KH000007",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2028-02-29"
+  },
+  {
+   "soThe": "4890 **** **** 8007",
+   "maKH": "KH000007",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Classic",
+   "hanMuc": 50000000,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2027-09-18"
+  },
+  {
+   "soThe": "9704 **** **** 2000",
+   "maKH": "KH000009",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2030-12-11"
+  },
+  {
+   "soThe": "4890 **** **** 6511",
+   "maKH": "KH000009",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Platinum",
+   "hanMuc": 200000000,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2029-04-10"
+  },
+  {
+   "soThe": "9704 **** **** 4832",
+   "maKH": "KH000011",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2029-05-17"
+  },
+  {
+   "soThe": "4890 **** **** 4286",
+   "maKH": "KH000012",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Classic",
+   "hanMuc": 50000000,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2028-08-25"
+  },
+  {
+   "soThe": "9704 **** **** 2827",
+   "maKH": "KH000013",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2030-09-08"
+  },
+  {
+   "soThe": "4890 **** **** 6598",
+   "maKH": "KH000013",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Platinum",
+   "hanMuc": 200000000,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2028-03-30"
+  },
+  {
+   "soThe": "9704 **** **** 3689",
+   "maKH": "KH000015",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2029-03-03"
+  },
+  {
+   "soThe": "9704 **** **** 7293",
+   "maKH": "KH000017",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2028-10-07"
+  },
+  {
+   "soThe": "4890 **** **** 4885",
+   "maKH": "KH000017",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Platinum",
+   "hanMuc": 200000000,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2027-03-23"
+  },
+  {
+   "soThe": "9704 **** **** 5337",
+   "maKH": "KH000019",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2030-08-03"
+  },
+  {
+   "soThe": "9704 **** **** 1143",
+   "maKH": "KH000021",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2028-03-01"
+  },
+  {
+   "soThe": "4890 **** **** 2160",
+   "maKH": "KH000021",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Platinum",
+   "hanMuc": 200000000,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2026-12-24"
+  },
+  {
+   "soThe": "4890 **** **** 7923",
+   "maKH": "KH000022",
+   "loai": "Thẻ tín dụng quốc tế",
+   "hang": "Classic",
+   "hanMuc": 50000000,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2029-12-10"
+  },
+  {
+   "soThe": "9704 **** **** 8625",
+   "maKH": "KH000023",
+   "loai": "Thẻ ghi nợ nội địa",
+   "hang": "Chuẩn",
+   "hanMuc": null,
+   "trangThai": "Hoạt động",
+   "ngayHetHan": "2027-06-30"
+  }
+ ],
+ "dichVu": [
+  {
+   "maDV": "DV00001",
+   "maKH": "KH000001",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2025-09-01",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00002",
+   "maKH": "KH000001",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2025-09-01",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00003",
+   "maKH": "KH000002",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2023-07-10",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00004",
+   "maKH": "KH000002",
+   "tenDV": "Bảo hiểm nhân thọ",
+   "ngayDangKy": "2026-01-03",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00005",
+   "maKH": "KH000003",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2026-03-12",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00006",
+   "maKH": "KH000003",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2026-03-12",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00007",
+   "maKH": "KH000004",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2024-05-11",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00008",
+   "maKH": "KH000005",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2024-01-19",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00009",
+   "maKH": "KH000005",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2024-01-19",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00010",
+   "maKH": "KH000006",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2025-03-16",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00011",
+   "maKH": "KH000006",
+   "tenDV": "Thanh toán hóa đơn tự động",
+   "ngayDangKy": "2026-10-04",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00012",
+   "maKH": "KH000007",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2023-12-09",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00013",
+   "maKH": "KH000007",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2023-12-09",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00014",
+   "maKH": "KH000008",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2025-07-14",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00015",
+   "maKH": "KH000009",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2026-02-03",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00016",
+   "maKH": "KH000009",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2026-02-03",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00017",
+   "maKH": "KH000010",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2024-10-18",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00018",
+   "maKH": "KH000010",
+   "tenDV": "Bảo hiểm nhân thọ",
+   "ngayDangKy": "2026-03-23",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00019",
+   "maKH": "KH000011",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2025-03-05",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00020",
+   "maKH": "KH000011",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2025-03-05",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00021",
+   "maKH": "KH000012",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2023-04-09",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00022",
+   "maKH": "KH000013",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2023-09-22",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00023",
+   "maKH": "KH000013",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2023-09-22",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00024",
+   "maKH": "KH000014",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2024-10-22",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00025",
+   "maKH": "KH000014",
+   "tenDV": "Thấu chi tài khoản",
+   "ngayDangKy": "2026-03-11",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00026",
+   "maKH": "KH000015",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2026-02-01",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00027",
+   "maKH": "KH000015",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2026-02-01",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00028",
+   "maKH": "KH000016",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2024-02-29",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00029",
+   "maKH": "KH000017",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2026-07-02",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00030",
+   "maKH": "KH000017",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2026-07-02",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00031",
+   "maKH": "KH000018",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2026-06-04",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00032",
+   "maKH": "KH000018",
+   "tenDV": "Thanh toán hóa đơn tự động",
+   "ngayDangKy": "2026-07-22",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00033",
+   "maKH": "KH000019",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2023-05-31",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00034",
+   "maKH": "KH000019",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2023-05-31",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00035",
+   "maKH": "KH000020",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2026-07-12",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00036",
+   "maKH": "KH000021",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2026-04-12",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00037",
+   "maKH": "KH000021",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2026-04-12",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00038",
+   "maKH": "KH000022",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2023-12-15",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00039",
+   "maKH": "KH000022",
+   "tenDV": "Bảo hiểm nhân thọ",
+   "ngayDangKy": "2025-11-15",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00040",
+   "maKH": "KH000023",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2025-07-26",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00041",
+   "maKH": "KH000023",
+   "tenDV": "SMS Banking",
+   "ngayDangKy": "2025-07-26",
+   "trangThai": "Đang sử dụng"
+  },
+  {
+   "maDV": "DV00042",
+   "maKH": "KH000024",
+   "tenDV": "Ngân hàng điện tử (App)",
+   "ngayDangKy": "2026-08-22",
+   "trangThai": "Đang sử dụng"
+  }
+ ],
+ "nghiepVu": [
+  {
+   "maNV": "NV000001",
+   "maKH": "KH000001",
+   "loaiNV": "Gửi tiết kiệm",
+   "trangThai": "Đang xử lý",
+   "ngayTiepNhan": "2026-11-02T02:15:00.000Z",
+   "hanXuLy": "2026-11-04",
+   "uuTien": "Cao",
+   "giaTri": 1500000000,
+   "noiDung": "KH muốn gửi thêm 1,5 tỷ kỳ hạn 12 tháng",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-11-03T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000002",
+   "maKH": "KH000004",
+   "loaiNV": "Vay tiêu dùng",
+   "trangThai": "Chờ bổ sung",
+   "ngayTiepNhan": "2026-10-28T02:15:00.000Z",
+   "hanXuLy": "2026-11-02",
+   "uuTien": "Cao",
+   "giaTri": 200000000,
+   "noiDung": "Vay tiêu dùng sửa nhà, thiếu sao kê lương",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-10-29T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000003",
+   "maKH": "KH000006",
+   "loaiNV": "Phát hành thẻ",
+   "trangThai": "Chờ phê duyệt",
+   "ngayTiepNhan": "2026-10-31T02:15:00.000Z",
+   "hanXuLy": "2026-11-05",
+   "uuTien": "Trung bình",
+   "giaTri": 0,
+   "noiDung": "Phát hành thẻ tín dụng Platinum",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-11-01T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000004",
+   "maKH": "KH000009",
+   "loaiNV": "Chuyển tiền quốc tế",
+   "trangThai": "Chờ bổ sung",
+   "ngayTiepNhan": "2026-11-01T02:15:00.000Z",
+   "hanXuLy": "2026-11-03",
+   "uuTien": "Cao",
+   "giaTri": 12000,
+   "noiDung": "Chuyển học phí cho con du học Úc (AUD)",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-11-02T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000005",
+   "maKH": "KH000012",
+   "loaiNV": "Mở tài khoản",
+   "trangThai": "Tiếp nhận",
+   "ngayTiepNhan": "2026-11-03T02:15:00.000Z",
+   "hanXuLy": "2026-11-04",
+   "uuTien": "Trung bình",
+   "giaTri": 0,
+   "noiDung": "Mở tài khoản thanh toán + đăng ký App",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-11-03T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000006",
+   "maKH": "KH000015",
+   "loaiNV": "Vay mua nhà",
+   "trangThai": "Đang xử lý",
+   "ngayTiepNhan": "2026-10-25T02:15:00.000Z",
+   "hanXuLy": "2026-11-08",
+   "uuTien": "Cao",
+   "giaTri": 2200000000,
+   "noiDung": "Vay mua căn hộ chung cư Minh Khai",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-10-26T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000007",
+   "maKH": "KH000007",
+   "loaiNV": "Đăng ký dịch vụ",
+   "trangThai": "Đang xử lý",
+   "ngayTiepNhan": "2026-11-02T02:15:00.000Z",
+   "hanXuLy": "2026-11-03",
+   "uuTien": "Thấp",
+   "giaTri": 0,
+   "noiDung": "Đăng ký bảo hiểm sức khỏe",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-11-03T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000008",
+   "maKH": "KH000018",
+   "loaiNV": "Sao kê tài khoản",
+   "trangThai": "Tiếp nhận",
+   "ngayTiepNhan": "2026-11-03T02:15:00.000Z",
+   "hanXuLy": "2026-11-05",
+   "uuTien": "Thấp",
+   "giaTri": 0,
+   "noiDung": "Sao kê 12 tháng phục vụ xin visa",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-11-03T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000009",
+   "maKH": "KH000013",
+   "loaiNV": "Tất toán tiết kiệm",
+   "trangThai": "Tiếp nhận",
+   "ngayTiepNhan": "2026-11-03T02:15:00.000Z",
+   "hanXuLy": "2026-11-06",
+   "uuTien": "Trung bình",
+   "giaTri": 0,
+   "noiDung": "KH hỏi tất toán sổ sắp đáo hạn",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-11-03T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000010",
+   "maKH": "KH000020",
+   "loaiNV": "Vay tiêu dùng",
+   "trangThai": "Chờ phê duyệt",
+   "ngayTiepNhan": "2026-10-29T02:15:00.000Z",
+   "hanXuLy": "2026-11-04",
+   "uuTien": "Trung bình",
+   "giaTri": 120000000,
+   "noiDung": "Vay mua xe máy + đồ gia dụng",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-10-30T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000011",
+   "maKH": "KH000021",
+   "loaiNV": "Chuyển tiền quốc tế",
+   "trangThai": "Đang xử lý",
+   "ngayTiepNhan": "2026-11-02T02:15:00.000Z",
+   "hanXuLy": "2026-11-04",
+   "uuTien": "Trung bình",
+   "giaTri": 5000,
+   "noiDung": "Chuyển tiền trợ cấp thân nhân (USD)",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-11-03T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000012",
+   "maKH": "KH000010",
+   "loaiNV": "Phát hành thẻ",
+   "trangThai": "Tiếp nhận",
+   "ngayTiepNhan": "2026-11-03T02:15:00.000Z",
+   "hanXuLy": "2026-11-07",
+   "uuTien": "Thấp",
+   "giaTri": 0,
+   "noiDung": "Phát hành thẻ ghi nợ quốc tế",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-11-03T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000013",
+   "maKH": "KH000002",
+   "loaiNV": "Hủy dịch vụ",
+   "trangThai": "Chờ bổ sung",
+   "ngayTiepNhan": "2026-10-30T02:15:00.000Z",
+   "hanXuLy": "2026-11-01",
+   "uuTien": "Thấp",
+   "giaTri": 0,
+   "noiDung": "Hủy SMS Banking, thiếu phiếu đề nghị",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-10-31T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000014",
+   "maKH": "KH000003",
+   "loaiNV": "Gửi tiết kiệm",
+   "trangThai": "Hoàn tất",
+   "ngayTiepNhan": "2026-10-26T02:15:00.000Z",
+   "hanXuLy": "2026-10-28",
+   "uuTien": "Trung bình",
+   "giaTri": 500000000,
+   "noiDung": "Gửi tiết kiệm 6 tháng",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-10-27T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000015",
+   "maKH": "KH000005",
+   "loaiNV": "Mở tài khoản",
+   "trangThai": "Hoàn tất",
+   "ngayTiepNhan": "2026-10-27T02:15:00.000Z",
+   "hanXuLy": "2026-10-28",
+   "uuTien": "Thấp",
+   "giaTri": 0,
+   "noiDung": "Mở tài khoản số đẹp",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-10-28T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000016",
+   "maKH": "KH000017",
+   "loaiNV": "Phát hành thẻ",
+   "trangThai": "Hoàn tất",
+   "ngayTiepNhan": "2026-10-24T02:15:00.000Z",
+   "hanXuLy": "2026-10-29",
+   "uuTien": "Trung bình",
+   "giaTri": 0,
+   "noiDung": "Thẻ tín dụng Classic",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-10-25T08:30:00.000Z"
+  },
+  {
+   "maNV": "NV000017",
+   "maKH": "KH000022",
+   "loaiNV": "Đăng ký dịch vụ",
+   "trangThai": "Từ chối",
+   "ngayTiepNhan": "2026-10-22T02:15:00.000Z",
+   "hanXuLy": "2026-10-25",
+   "uuTien": "Thấp",
+   "giaTri": 0,
+   "noiDung": "KH đổi ý không đăng ký bảo hiểm",
+   "nguoiXuLy": "CV001",
+   "ngayCapNhat": "2026-10-23T08:30:00.000Z"
+  }
+ ],
+ "lichSu": [
+  {
+   "id": "LS000001",
+   "maNV": "NV000001",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-11-02T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000002",
+   "maNV": "NV000001",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-11-03T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000003",
+   "maNV": "NV000002",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-10-28T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000004",
+   "maNV": "NV000002",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-10-29T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000005",
+   "maNV": "NV000002",
+   "tuTrangThai": "Đang xử lý",
+   "denTrangThai": "Chờ bổ sung",
+   "thoiGian": "2026-10-30T04:20:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Khách hàng thiếu chứng từ, đã thông báo bổ sung"
+  },
+  {
+   "id": "LS000006",
+   "maNV": "NV000003",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-10-31T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000007",
+   "maNV": "NV000003",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-11-01T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000008",
+   "maNV": "NV000003",
+   "tuTrangThai": "Đang xử lý",
+   "denTrangThai": "Chờ phê duyệt",
+   "thoiGian": "2026-11-02T04:20:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000009",
+   "maNV": "NV000004",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-11-01T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000010",
+   "maNV": "NV000004",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-11-02T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000011",
+   "maNV": "NV000004",
+   "tuTrangThai": "Đang xử lý",
+   "denTrangThai": "Chờ bổ sung",
+   "thoiGian": "2026-11-03T04:20:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Khách hàng thiếu chứng từ, đã thông báo bổ sung"
+  },
+  {
+   "id": "LS000012",
+   "maNV": "NV000005",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-11-03T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000013",
+   "maNV": "NV000006",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-10-25T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000014",
+   "maNV": "NV000006",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-10-26T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000015",
+   "maNV": "NV000007",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-11-02T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000016",
+   "maNV": "NV000007",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-11-03T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000017",
+   "maNV": "NV000008",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-11-03T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000018",
+   "maNV": "NV000009",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-11-03T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000019",
+   "maNV": "NV000010",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-10-29T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000020",
+   "maNV": "NV000010",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-10-30T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000021",
+   "maNV": "NV000010",
+   "tuTrangThai": "Đang xử lý",
+   "denTrangThai": "Chờ phê duyệt",
+   "thoiGian": "2026-10-31T04:20:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000022",
+   "maNV": "NV000011",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-11-02T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000023",
+   "maNV": "NV000011",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-11-03T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000024",
+   "maNV": "NV000012",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-11-03T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000025",
+   "maNV": "NV000013",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-10-30T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000026",
+   "maNV": "NV000013",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-10-31T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000027",
+   "maNV": "NV000013",
+   "tuTrangThai": "Đang xử lý",
+   "denTrangThai": "Chờ bổ sung",
+   "thoiGian": "2026-11-01T04:20:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Khách hàng thiếu chứng từ, đã thông báo bổ sung"
+  },
+  {
+   "id": "LS000028",
+   "maNV": "NV000014",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-10-26T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000029",
+   "maNV": "NV000014",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-10-27T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000030",
+   "maNV": "NV000014",
+   "tuTrangThai": "Đang xử lý",
+   "denTrangThai": "Hoàn tất",
+   "thoiGian": "2026-10-28T04:20:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000031",
+   "maNV": "NV000015",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-10-27T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000032",
+   "maNV": "NV000015",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-10-28T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000033",
+   "maNV": "NV000015",
+   "tuTrangThai": "Đang xử lý",
+   "denTrangThai": "Hoàn tất",
+   "thoiGian": "2026-10-29T04:20:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000034",
+   "maNV": "NV000016",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-10-24T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000035",
+   "maNV": "NV000016",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-10-25T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000036",
+   "maNV": "NV000016",
+   "tuTrangThai": "Đang xử lý",
+   "denTrangThai": "Chờ phê duyệt",
+   "thoiGian": "2026-10-26T04:20:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000037",
+   "maNV": "NV000016",
+   "tuTrangThai": "Chờ phê duyệt",
+   "denTrangThai": "Hoàn tất",
+   "thoiGian": "2026-10-27T05:30:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000038",
+   "maNV": "NV000017",
+   "tuTrangThai": null,
+   "denTrangThai": "Tiếp nhận",
+   "thoiGian": "2026-10-22T02:00:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": "Tiếp nhận yêu cầu tại quầy"
+  },
+  {
+   "id": "LS000039",
+   "maNV": "NV000017",
+   "tuTrangThai": "Tiếp nhận",
+   "denTrangThai": "Đang xử lý",
+   "thoiGian": "2026-10-23T03:10:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "id": "LS000040",
+   "maNV": "NV000017",
+   "tuTrangThai": "Đang xử lý",
+   "denTrangThai": "Từ chối",
+   "thoiGian": "2026-10-24T04:20:00.000Z",
+   "nguoiThucHien": "CV001",
+   "ghiChu": ""
+  }
+ ],
+ "hoSo": [
+  {
+   "maHS": "HS000001",
+   "maNV": "NV000001",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-02T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000002",
+   "maNV": "NV000001",
+   "tenTaiLieu": "Phiếu gửi tiền tiết kiệm",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000003",
+   "maNV": "NV000002",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-28T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000004",
+   "maNV": "NV000002",
+   "tenTaiLieu": "Đơn đề nghị vay vốn",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-28T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000005",
+   "maNV": "NV000002",
+   "tenTaiLieu": "Hợp đồng lao động",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-28T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000006",
+   "maNV": "NV000002",
+   "tenTaiLieu": "Sao kê lương 6 tháng",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000007",
+   "maNV": "NV000002",
+   "tenTaiLieu": "Xác nhận cư trú",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Cần bổ sung",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": "Bản sao không rõ / hết hiệu lực, yêu cầu nộp lại"
+  },
+  {
+   "maHS": "HS000008",
+   "maNV": "NV000003",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-31T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000009",
+   "maNV": "NV000003",
+   "tenTaiLieu": "Đơn đề nghị phát hành thẻ",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-31T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000010",
+   "maNV": "NV000003",
+   "tenTaiLieu": "Chứng minh thu nhập",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-31T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000011",
+   "maNV": "NV000004",
+   "tenTaiLieu": "CCCD / Hộ chiếu",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-01T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000012",
+   "maNV": "NV000004",
+   "tenTaiLieu": "Lệnh chuyển tiền",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-01T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000013",
+   "maNV": "NV000004",
+   "tenTaiLieu": "Chứng từ chứng minh mục đích",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000014",
+   "maNV": "NV000004",
+   "tenTaiLieu": "Giấy tờ người thụ hưởng",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Cần bổ sung",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": "Bản sao không rõ / hết hiệu lực, yêu cầu nộp lại"
+  },
+  {
+   "maHS": "HS000015",
+   "maNV": "NV000005",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-03T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000016",
+   "maNV": "NV000005",
+   "tenTaiLieu": "Đơn đề nghị mở tài khoản",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000017",
+   "maNV": "NV000005",
+   "tenTaiLieu": "Mẫu chữ ký",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000018",
+   "maNV": "NV000006",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-25T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000019",
+   "maNV": "NV000006",
+   "tenTaiLieu": "Đơn đề nghị vay vốn",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-25T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000020",
+   "maNV": "NV000006",
+   "tenTaiLieu": "Hợp đồng mua bán nhà",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-25T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000021",
+   "maNV": "NV000006",
+   "tenTaiLieu": "Giấy chứng nhận QSDĐ",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-25T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000022",
+   "maNV": "NV000006",
+   "tenTaiLieu": "Chứng minh thu nhập",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-25T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000023",
+   "maNV": "NV000006",
+   "tenTaiLieu": "Giấy xác nhận tình trạng hôn nhân",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000024",
+   "maNV": "NV000007",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-02T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000025",
+   "maNV": "NV000007",
+   "tenTaiLieu": "Phiếu đăng ký dịch vụ",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000026",
+   "maNV": "NV000008",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-03T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000027",
+   "maNV": "NV000008",
+   "tenTaiLieu": "Phiếu yêu cầu sao kê",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000028",
+   "maNV": "NV000009",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-03T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000029",
+   "maNV": "NV000009",
+   "tenTaiLieu": "Sổ tiết kiệm gốc",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000030",
+   "maNV": "NV000009",
+   "tenTaiLieu": "Giấy đề nghị tất toán",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000031",
+   "maNV": "NV000010",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-29T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000032",
+   "maNV": "NV000010",
+   "tenTaiLieu": "Đơn đề nghị vay vốn",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-29T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000033",
+   "maNV": "NV000010",
+   "tenTaiLieu": "Hợp đồng lao động",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-29T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000034",
+   "maNV": "NV000010",
+   "tenTaiLieu": "Sao kê lương 6 tháng",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-29T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000035",
+   "maNV": "NV000010",
+   "tenTaiLieu": "Xác nhận cư trú",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-29T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000036",
+   "maNV": "NV000011",
+   "tenTaiLieu": "CCCD / Hộ chiếu",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-02T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000037",
+   "maNV": "NV000011",
+   "tenTaiLieu": "Lệnh chuyển tiền",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-02T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000038",
+   "maNV": "NV000011",
+   "tenTaiLieu": "Chứng từ chứng minh mục đích",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-02T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000039",
+   "maNV": "NV000011",
+   "tenTaiLieu": "Giấy tờ người thụ hưởng",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000040",
+   "maNV": "NV000012",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-11-03T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000041",
+   "maNV": "NV000012",
+   "tenTaiLieu": "Đơn đề nghị phát hành thẻ",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000042",
+   "maNV": "NV000012",
+   "tenTaiLieu": "Chứng minh thu nhập",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Chưa nhận",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000043",
+   "maNV": "NV000013",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-30T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000044",
+   "maNV": "NV000013",
+   "tenTaiLieu": "Phiếu đề nghị hủy dịch vụ",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Cần bổ sung",
+   "ngayNhan": null,
+   "nguoiCapNhat": "CV001",
+   "ghiChu": "Bản sao không rõ / hết hiệu lực, yêu cầu nộp lại"
+  },
+  {
+   "maHS": "HS000045",
+   "maNV": "NV000014",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-26T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000046",
+   "maNV": "NV000014",
+   "tenTaiLieu": "Phiếu gửi tiền tiết kiệm",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-26T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000047",
+   "maNV": "NV000015",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-27T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000048",
+   "maNV": "NV000015",
+   "tenTaiLieu": "Đơn đề nghị mở tài khoản",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-27T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000049",
+   "maNV": "NV000015",
+   "tenTaiLieu": "Mẫu chữ ký",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-27T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000050",
+   "maNV": "NV000016",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-24T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000051",
+   "maNV": "NV000016",
+   "tenTaiLieu": "Đơn đề nghị phát hành thẻ",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-24T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000052",
+   "maNV": "NV000016",
+   "tenTaiLieu": "Chứng minh thu nhập",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-24T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000053",
+   "maNV": "NV000017",
+   "tenTaiLieu": "CCCD",
+   "loai": "Giấy tờ tùy thân",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-22T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  },
+  {
+   "maHS": "HS000054",
+   "maNV": "NV000017",
+   "tenTaiLieu": "Phiếu đăng ký dịch vụ",
+   "loai": "Chứng từ nghiệp vụ",
+   "trangThai": "Đã nhận",
+   "ngayNhan": "2026-10-22T03:00:00.000Z",
+   "nguoiCapNhat": "CV001",
+   "ghiChu": ""
+  }
+ ],
+ "congViec": [
+  {
+   "maCongViec": "CVI00001",
+   "tieuDe": "Gọi khách hàng bổ sung sao kê lương",
+   "maKH": "KH000004",
+   "maNV": "NV000002",
+   "nguoiThucHien": "CV001",
+   "uuTien": "Cao",
+   "trangThai": "Chưa làm",
+   "ngayBatDau": "2026-11-01",
+   "deadline": "2026-11-03",
+   "ghiChu": "KH hẹn gửi qua email trước 15h",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00002",
+   "tieuDe": "Nhắc KH bổ sung chứng từ mục đích chuyển tiền",
+   "maKH": "KH000009",
+   "maNV": "NV000004",
+   "nguoiThucHien": "CV001",
+   "uuTien": "Cao",
+   "trangThai": "Đang làm",
+   "ngayBatDau": "2026-11-01",
+   "deadline": "2026-11-03",
+   "ghiChu": "",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00003",
+   "tieuDe": "Tư vấn tái tục sổ tiết kiệm sắp đáo hạn",
+   "maKH": "KH000007",
+   "maNV": null,
+   "nguoiThucHien": "CV001",
+   "uuTien": "Trung bình",
+   "trangThai": "Chưa làm",
+   "ngayBatDau": "2026-11-01",
+   "deadline": "2026-11-03",
+   "ghiChu": "Sổ đáo hạn ngày mai",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00004",
+   "tieuDe": "Gọi chúc mừng sinh nhật khách hàng",
+   "maKH": "KH000016",
+   "maNV": null,
+   "nguoiThucHien": "CV001",
+   "uuTien": "Thấp",
+   "trangThai": "Chưa làm",
+   "ngayBatDau": "2026-11-01",
+   "deadline": "2026-11-03",
+   "ghiChu": "",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00005",
+   "tieuDe": "Hoàn thiện tờ trình vay mua nhà",
+   "maKH": "KH000015",
+   "maNV": "NV000006",
+   "nguoiThucHien": "CV001",
+   "uuTien": "Cao",
+   "trangThai": "Đang làm",
+   "ngayBatDau": "2026-11-01",
+   "deadline": "2026-11-05",
+   "ghiChu": "Chờ kết quả định giá tài sản",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00006",
+   "tieuDe": "Kiểm tra giao dịch chuyển khoản lớn",
+   "maKH": "KH000001",
+   "maNV": null,
+   "nguoiThucHien": "CV001",
+   "uuTien": "Cao",
+   "trangThai": "Chưa làm",
+   "ngayBatDau": "2026-10-31",
+   "deadline": "2026-11-02",
+   "ghiChu": "Giao dịch -850 triệu hôm qua",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00007",
+   "tieuDe": "Gửi hướng dẫn hủy dịch vụ SMS",
+   "maKH": "KH000002",
+   "maNV": "NV000013",
+   "nguoiThucHien": "CV001",
+   "uuTien": "Thấp",
+   "trangThai": "Chưa làm",
+   "ngayBatDau": "2026-10-30",
+   "deadline": "2026-11-01",
+   "ghiChu": "",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00008",
+   "tieuDe": "Chuẩn bị nội dung họp giao ban tuần",
+   "maKH": null,
+   "maNV": null,
+   "nguoiThucHien": "CV001",
+   "uuTien": "Trung bình",
+   "trangThai": "Chưa làm",
+   "ngayBatDau": "2026-11-01",
+   "deadline": "2026-11-04",
+   "ghiChu": "Số liệu huy động + thẻ",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00009",
+   "tieuDe": "Tổng hợp báo cáo KPI giữa tháng",
+   "maKH": null,
+   "maNV": null,
+   "nguoiThucHien": "CV001",
+   "uuTien": "Trung bình",
+   "trangThai": "Chưa làm",
+   "ngayBatDau": "2026-11-01",
+   "deadline": "2026-11-06",
+   "ghiChu": "",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00010",
+   "tieuDe": "Hẹn gặp KH ưu tiên tư vấn bảo hiểm",
+   "maKH": "KH000013",
+   "maNV": null,
+   "nguoiThucHien": "CV001",
+   "uuTien": "Trung bình",
+   "trangThai": "Chưa làm",
+   "ngayBatDau": "2026-11-01",
+   "deadline": "2026-11-07",
+   "ghiChu": "",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00011",
+   "tieuDe": "Xác minh thông tin cư trú KH vay",
+   "maKH": "KH000020",
+   "maNV": "NV000010",
+   "nguoiThucHien": "CV001",
+   "uuTien": "Trung bình",
+   "trangThai": "Đang làm",
+   "ngayBatDau": "2026-11-01",
+   "deadline": "2026-11-04",
+   "ghiChu": "",
+   "ngayHoanThanh": null
+  },
+  {
+   "maCongViec": "CVI00012",
+   "tieuDe": "Gọi lại KH hỏi về lãi suất tiết kiệm",
+   "maKH": "KH000011",
+   "maNV": null,
+   "nguoiThucHien": "CV001",
+   "uuTien": "Thấp",
+   "trangThai": "Hoàn thành",
+   "ngayBatDau": "2026-10-29",
+   "deadline": "2026-10-31",
+   "ghiChu": "",
+   "ngayHoanThanh": "2026-10-31T09:00:00.000Z"
+  },
+  {
+   "maCongViec": "CVI00013",
+   "tieuDe": "Cập nhật CCCD gắn chip cho KH",
+   "maKH": "KH000005",
+   "maNV": null,
+   "nguoiThucHien": "CV001",
+   "uuTien": "Trung bình",
+   "trangThai": "Hoàn thành",
+   "ngayBatDau": "2026-10-30",
+   "deadline": "2026-11-01",
+   "ghiChu": "",
+   "ngayHoanThanh": "2026-11-01T09:00:00.000Z"
+  },
+  {
+   "maCongViec": "CVI00014",
+   "tieuDe": "Gửi bộ hồ sơ phát hành thẻ sang TT Thẻ",
+   "maKH": "KH000006",
+   "maNV": "NV000003",
+   "nguoiThucHien": "CV001",
+   "uuTien": "Trung bình",
+   "trangThai": "Hoàn thành",
+   "ngayBatDau": "2026-10-31",
+   "deadline": "2026-11-02",
+   "ghiChu": "",
+   "ngayHoanThanh": "2026-11-02T09:00:00.000Z"
+  }
+ ],
+ "ghiChu": [
+  {
+   "id": "GC001",
+   "noiDung": "KH Nguyễn Văn An muốn tư vấn thêm gói bảo hiểm cho con - hẹn tuần sau.",
+   "maKH": "KH000001",
+   "ngayTao": "2026-11-01T03:00:00.000Z",
+   "ghim": true
+  },
+  {
+   "id": "GC002",
+   "noiDung": "Họp giao ban thứ 6: chuẩn bị số liệu huy động + thẻ tín dụng.",
+   "maKH": null,
+   "ngayTao": "2026-11-02T01:00:00.000Z",
+   "ghim": true
+  },
+  {
+   "id": "GC003",
+   "noiDung": "Chị Hạnh (KH ưu tiên) thích được liên hệ qua Zalo buổi chiều.",
+   "maKH": "KH000006",
+   "ngayTao": "2026-10-29T07:00:00.000Z",
+   "ghim": false
+  },
+  {
+   "id": "GC004",
+   "noiDung": "Lãi suất tiết kiệm 12 tháng mới áp dụng từ đầu tháng: 5,4%/năm (số liệu demo).",
+   "maKH": null,
+   "ngayTao": "2026-10-26T02:00:00.000Z",
+   "ghim": false
+  }
+ ],
+ "kpiHoatDong": [
+  {
+   "id": "HD00003",
+   "maCV": "CV001",
+   "ngay": "2026-11-01T05:07:00.000Z",
+   "nhom": "Thẻ",
+   "hoatDong": "Phát hành thẻ",
+   "moTa": "Phát hành thẻ - Trịnh Thị Mai",
+   "diem": 5,
+   "maKH": "KH000012",
+   "maNV": null
+  },
+  {
+   "id": "HD00005",
+   "maCV": "CV001",
+   "ngay": "2026-11-01T05:28:00.000Z",
+   "nhom": "Khác",
+   "hoatDong": "Giải ngân khoản vay",
+   "moTa": "Giải ngân khoản vay - Phan Văn Long",
+   "diem": 8,
+   "maKH": "KH000011",
+   "maNV": null
+  },
+  {
+   "id": "HD00004",
+   "maCV": "CV001",
+   "ngay": "2026-11-02T05:17:00.000Z",
+   "nhom": "Khác",
+   "hoatDong": "Chuyển tiền quốc tế",
+   "moTa": "Chuyển tiền quốc tế - Đinh Thị Ngọc",
+   "diem": 3,
+   "maKH": "KH000014",
+   "maNV": null
+  },
+  {
+   "id": "HD00002",
+   "maCV": "CV001",
+   "ngay": "2026-11-02T08:30:00.000Z",
+   "nhom": "Khác",
+   "hoatDong": "Chuyển tiền quốc tế",
+   "moTa": "Chuyển tiền quốc tế - Hoàng Minh Đạt",
+   "diem": 3,
+   "maKH": "KH000005",
+   "maNV": null
+  },
+  {
+   "id": "HD00001",
+   "maCV": "CV001",
+   "ngay": "2026-11-03T02:00:00.000Z",
+   "nhom": "Tài khoản",
+   "hoatDong": "Mở tài khoản",
+   "moTa": "Mở tài khoản - Hồ Thị Thảo",
+   "diem": 3,
+   "maKH": "KH000018",
+   "maNV": null
+  }
+ ],
+ "kpiLichSu": [
+  {
+   "thang": "05/2026",
+   "mucTieu": 230,
+   "datDuoc": 212
+  },
+  {
+   "thang": "06/2026",
+   "mucTieu": 230,
+   "datDuoc": 238
+  },
+  {
+   "thang": "07/2026",
+   "mucTieu": 230,
+   "datDuoc": 225
+  },
+  {
+   "thang": "08/2026",
+   "mucTieu": 230,
+   "datDuoc": 247
+  },
+  {
+   "thang": "09/2026",
+   "mucTieu": 230,
+   "datDuoc": 219
+  },
+  {
+   "thang": "10/2026",
+   "mucTieu": 230,
+   "datDuoc": 241
+  }
+ ],
+ "canhBaoDaXuLy": [],
+ "khoTaiLieu": [
+  {
+   "phienBan": "1.0",
+   "luotXem": 128,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-TK-01",
+   "ten": "Giấy đề nghị mở tài khoản thanh toán kiêm hợp đồng",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Tài khoản"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 2,
+   "chungTu": [
+    "Đơn đề nghị mở tài khoản"
+   ],
+   "mucDich": "Khách hàng cá nhân đăng ký mở tài khoản thanh toán VND/ngoại tệ tại quầy.",
+   "tuKhoa": "mở tài khoản, tài khoản thanh toán, đăng ký tài khoản, khách hàng mới, ekyc",
+   "moTa": "Mẫu đơn kiêm hợp đồng mở và sử dụng tài khoản thanh toán, kèm đăng ký dịch vụ ngân hàng điện tử đi kèm.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Loại tài khoản đề nghị mở (VND / USD / khác)",
+       "Số tài khoản mong muốn (nếu có)",
+       "Đăng ký ngân hàng điện tử (App / SMS Banking)",
+       "Số điện thoại nhận OTP",
+       "Mục đích sử dụng tài khoản"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-TK-01",
+   "ngayCapNhat": "2026-10-27",
+   "ngayHieuLuc": "2026-04-04"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 64,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-TK-02",
+   "ten": "Phiếu đăng ký mẫu chữ ký",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Tài khoản"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "chungTu": [
+    "Mẫu chữ ký"
+   ],
+   "mucDich": "Lưu mẫu chữ ký của chủ tài khoản để đối chiếu khi giao dịch tại quầy.",
+   "tuKhoa": "chữ ký, mẫu chữ ký, đối chiếu, chủ tài khoản",
+   "moTa": "Gồm 2 ô chữ ký mẫu và thông tin chủ tài khoản. Dùng khi mở tài khoản hoặc thay đổi chữ ký.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Số tài khoản",
+       "Chữ ký mẫu thứ nhất",
+       "Chữ ký mẫu thứ hai",
+       "Lý do đăng ký (mở mới / thay đổi)"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-TK-02",
+   "ngayCapNhat": "2026-10-20",
+   "ngayHieuLuc": "2026-03-22"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 97,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-TK-03",
+   "ten": "Phiếu yêu cầu sao kê tài khoản",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Tài khoản"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "chungTu": [
+    "Phiếu yêu cầu sao kê"
+   ],
+   "mucDich": "Khách hàng yêu cầu cung cấp sao kê giao dịch tài khoản theo khoảng thời gian.",
+   "tuKhoa": "sao kê, lịch sử giao dịch, chứng minh tài chính, visa, sao kê lương",
+   "moTa": "Khách hàng chọn khoảng thời gian, hình thức nhận (bản giấy có dấu / bản điện tử qua email).",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Số tài khoản cần sao kê",
+       "Từ ngày … đến ngày …",
+       "Hình thức nhận (bản giấy / email)",
+       "Số bản",
+       "Mục đích sử dụng (xin visa, vay vốn, …)"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-TK-03",
+   "ngayCapNhat": "2026-10-13",
+   "ngayHieuLuc": "2026-03-09"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 85,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-TK-04",
+   "ten": "Giấy đề nghị xác nhận số dư tài khoản",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Tài khoản",
+    "Tiền gửi"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "mucDich": "Xác nhận số dư tài khoản / tiền gửi phục vụ chứng minh tài chính, xin visa, du học.",
+   "tuKhoa": "xác nhận số dư, chứng minh tài chính, visa, du học, phong tỏa",
+   "moTa": "Có thể chọn xác nhận bằng tiếng Việt hoặc tiếng Anh, có/không phong tỏa số dư.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Số tài khoản / số sổ tiết kiệm",
+       "Ngày chốt số dư",
+       "Ngôn ngữ (Tiếng Việt / Tiếng Anh)",
+       "Phong tỏa số dư (có / không) – đến ngày",
+       "Mục đích xác nhận"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-TK-04",
+   "ngayCapNhat": "2026-10-06",
+   "ngayHieuLuc": "2026-02-24"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 52,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-KH-01",
+   "ten": "Giấy đề nghị thay đổi thông tin khách hàng",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Chung"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "mucDich": "Cập nhật thông tin cá nhân: CCCD gắn chip, số điện thoại, địa chỉ, email.",
+   "tuKhoa": "thay đổi thông tin, cập nhật cccd, đổi số điện thoại, đổi địa chỉ",
+   "moTa": "Dùng khi khách hàng đổi giấy tờ tùy thân hoặc thông tin liên lạc. Cần xuất trình bản gốc giấy tờ mới.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Thông tin cũ",
+       "Thông tin đề nghị thay đổi",
+       "Giấy tờ chứng minh kèm theo"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-KH-01",
+   "ngayCapNhat": "2026-09-29",
+   "ngayHieuLuc": "2026-02-11"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 143,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-TG-01",
+   "ten": "Phiếu gửi tiền tiết kiệm",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Tiền gửi"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "chungTu": [
+    "Phiếu gửi tiền tiết kiệm"
+   ],
+   "mucDich": "Khách hàng gửi tiền tiết kiệm có kỳ hạn tại quầy.",
+   "tuKhoa": "gửi tiết kiệm, gửi tiền, sổ tiết kiệm, kỳ hạn, huy động",
+   "moTa": "Ghi rõ số tiền, kỳ hạn, hình thức trả lãi và hình thức xử lý khi đến hạn (tái tục / tất toán).",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Số tiền gửi (bằng số / bằng chữ)",
+       "Kỳ hạn gửi",
+       "Hình thức trả lãi (cuối kỳ / hằng tháng)",
+       "Khi đến hạn (tái tục gốc / tái tục gốc + lãi / tất toán)",
+       "Nguồn tiền (tiền mặt / chuyển khoản từ TK số …)"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-TG-01",
+   "ngayCapNhat": "2026-09-22",
+   "ngayHieuLuc": "2026-01-29"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 76,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-TG-02",
+   "ten": "Giấy đề nghị tất toán tiền gửi tiết kiệm",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Tiền gửi"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "chungTu": [
+    "Giấy đề nghị tất toán"
+   ],
+   "mucDich": "Tất toán sổ tiết kiệm đúng hạn hoặc trước hạn.",
+   "tuKhoa": "tất toán, rút tiết kiệm, đáo hạn, rút trước hạn, sổ tiết kiệm",
+   "moTa": "Nếu tất toán trước hạn, khách hàng được thông báo áp dụng lãi suất không kỳ hạn.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Số sổ tiết kiệm",
+       "Số tiền gốc",
+       "Tất toán (đúng hạn / trước hạn)",
+       "Nhận tiền (tiền mặt / chuyển vào TK số …)"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-TG-02",
+   "ngayCapNhat": "2026-09-15",
+   "ngayHieuLuc": "2026-01-16"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 21,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-TG-03",
+   "ten": "Đơn trình báo mất sổ tiết kiệm",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Tiền gửi"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "mucDich": "Khách hàng báo mất, hỏng sổ tiết kiệm và đề nghị cấp lại / tạm khóa.",
+   "tuKhoa": "mất sổ, cấp lại sổ, hỏng sổ tiết kiệm, khóa sổ",
+   "moTa": "Ngân hàng tạm khóa sổ ngay khi tiếp nhận đơn và hướng dẫn thủ tục cấp lại.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Số sổ tiết kiệm (nếu nhớ)",
+       "Ngày gửi / số tiền",
+       "Thời điểm, hoàn cảnh mất sổ",
+       "Đề nghị (tạm khóa / cấp lại / tất toán)"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-TG-03",
+   "ngayCapNhat": "2026-09-08",
+   "ngayHieuLuc": "2026-01-03"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 156,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-KV-01",
+   "ten": "Giấy đề nghị vay vốn kiêm phương án trả nợ",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Khoản vay"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 3,
+   "chungTu": [
+    "Đơn đề nghị vay vốn"
+   ],
+   "mucDich": "Khách hàng đề nghị vay vốn tiêu dùng, mua nhà, mua ô tô, kinh doanh.",
+   "tuKhoa": "vay vốn, đề nghị vay, phương án trả nợ, vay tiêu dùng, vay mua nhà, vay mua ô tô, tín dụng",
+   "moTa": "Gồm thông tin nhu cầu vay, nguồn thu nhập, tài sản bảo đảm và phương án trả nợ dự kiến.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Số tiền đề nghị vay",
+       "Mục đích vay",
+       "Thời hạn vay",
+       "Nguồn thu nhập trả nợ hằng tháng",
+       "Tài sản bảo đảm (nếu có)",
+       "Phương án trả nợ (gốc + lãi hằng tháng / gốc cuối kỳ)"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết sử dụng vốn vay đúng mục đích và trả nợ gốc, lãi đúng hạn theo hợp đồng tín dụng."
+   },
+   "id": "BM-KV-01",
+   "ngayCapNhat": "2026-09-01",
+   "ngayHieuLuc": "2025-12-21"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 88,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-KV-02",
+   "ten": "Hợp đồng tín dụng (mẫu tham khảo)",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Khoản vay"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 8,
+   "mucDich": "Mẫu hợp đồng cho vay cá nhân sau khi hồ sơ được phê duyệt.",
+   "tuKhoa": "hợp đồng tín dụng, hợp đồng vay, giải ngân, lãi suất, ký hợp đồng",
+   "moTa": "Các điều khoản chính: số tiền, thời hạn, lãi suất, phương thức trả nợ, quyền và nghĩa vụ các bên.",
+   "noiDung": {
+    "kieu": "text",
+    "doan": [
+     "Điều 1. Số tiền cho vay, mục đích và thời hạn vay.",
+     "Điều 2. Lãi suất cho vay, phương thức điều chỉnh lãi suất.",
+     "Điều 3. Phương thức giải ngân và trả nợ.",
+     "Điều 4. Biện pháp bảo đảm tiền vay.",
+     "Điều 5. Quyền và nghĩa vụ của bên vay.",
+     "Điều 6. Quyền và nghĩa vụ của ngân hàng.",
+     "Điều 7. Xử lý nợ quá hạn, chấm dứt hợp đồng."
+    ]
+   },
+   "id": "BM-KV-02",
+   "ngayCapNhat": "2026-08-25",
+   "ngayHieuLuc": "2025-12-08"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 47,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-KV-03",
+   "ten": "Hợp đồng thế chấp tài sản (mẫu tham khảo)",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Khoản vay"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 6,
+   "mucDich": "Thế chấp bất động sản / phương tiện để bảo đảm khoản vay.",
+   "tuKhoa": "thế chấp, tài sản bảo đảm, sổ đỏ, công chứng, đăng ký giao dịch bảo đảm",
+   "moTa": "Cần công chứng và đăng ký giao dịch bảo đảm trước khi giải ngân.",
+   "noiDung": {
+    "kieu": "text",
+    "doan": [
+     "Điều 1. Tài sản thế chấp (mô tả, giấy chứng nhận).",
+     "Điều 2. Nghĩa vụ được bảo đảm.",
+     "Điều 3. Giá trị tài sản theo định giá.",
+     "Điều 4. Quyền và nghĩa vụ của bên thế chấp.",
+     "Điều 5. Xử lý tài sản thế chấp."
+    ]
+   },
+   "id": "BM-KV-03",
+   "ngayCapNhat": "2026-08-18",
+   "ngayHieuLuc": "2025-11-25"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 112,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-KV-04",
+   "ten": "Giấy xác nhận thu nhập",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Khoản vay",
+    "Thẻ"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "chungTu": [
+    "Chứng minh thu nhập"
+   ],
+   "mucDich": "Đơn vị công tác xác nhận thu nhập của khách hàng khi vay vốn hoặc mở thẻ tín dụng.",
+   "tuKhoa": "xác nhận thu nhập, chứng minh thu nhập, lương, hợp đồng lao động",
+   "moTa": "Do cơ quan / doanh nghiệp nơi khách hàng làm việc ký, đóng dấu.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Tên đơn vị công tác",
+       "Chức vụ",
+       "Thời gian công tác",
+       "Thu nhập bình quân hằng tháng",
+       "Hình thức trả lương (chuyển khoản / tiền mặt)"
+      ]
+     }
+    ],
+    "camKet": "Đơn vị xác nhận các thông tin trên là chính xác."
+   },
+   "id": "BM-KV-04",
+   "ngayCapNhat": "2026-08-11",
+   "ngayHieuLuc": "2025-11-12"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 39,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-KV-05",
+   "ten": "Giấy đề nghị giải ngân",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Khoản vay"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "mucDich": "Đề nghị ngân hàng giải ngân theo hợp đồng tín dụng đã ký.",
+   "tuKhoa": "giải ngân, rút vốn vay, nhận tiền vay, khế ước",
+   "moTa": "Ghi rõ số tiền giải ngân, hình thức nhận tiền và đối tượng thụ hưởng.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Số hợp đồng tín dụng",
+       "Số tiền đề nghị giải ngân",
+       "Hình thức (chuyển khoản cho bên bán / vào TK khách hàng)",
+       "Thông tin bên thụ hưởng"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-KV-05",
+   "ngayCapNhat": "2026-08-04",
+   "ngayHieuLuc": "2025-10-30"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 94,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-TH-01",
+   "ten": "Giấy đề nghị phát hành thẻ ghi nợ",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Thẻ"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "chungTu": [
+    "Đơn đề nghị phát hành thẻ"
+   ],
+   "mucDich": "Đăng ký phát hành thẻ ghi nợ nội địa / quốc tế liên kết tài khoản thanh toán.",
+   "tuKhoa": "phát hành thẻ, thẻ ghi nợ, thẻ atm, thẻ debit, mở thẻ",
+   "moTa": "Khách hàng chọn loại thẻ, hạng thẻ, tài khoản liên kết và hình thức nhận thẻ.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Loại thẻ (nội địa / quốc tế)",
+       "Hạng thẻ",
+       "Tài khoản liên kết",
+       "Tên in trên thẻ",
+       "Nhận thẻ (tại quầy / chuyển phát)"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-TH-01",
+   "ngayCapNhat": "2026-07-28",
+   "ngayHieuLuc": "2025-10-17"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 121,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-TH-02",
+   "ten": "Giấy đề nghị phát hành thẻ tín dụng",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Thẻ"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 2,
+   "chungTu": [
+    "Đơn đề nghị phát hành thẻ"
+   ],
+   "mucDich": "Đăng ký phát hành thẻ tín dụng quốc tế, đề xuất hạn mức.",
+   "tuKhoa": "thẻ tín dụng, credit card, hạn mức, phát hành thẻ, thẻ quốc tế",
+   "moTa": "Bao gồm thông tin thu nhập, hạn mức đề nghị, hình thức bảo đảm (tín chấp / ký quỹ) và đăng ký trích nợ tự động.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Hạng thẻ đề nghị",
+       "Hạn mức đề nghị",
+       "Thu nhập hằng tháng",
+       "Hình thức phát hành (tín chấp / ký quỹ / thế chấp)",
+       "Đăng ký trích nợ tự động từ TK số",
+       "Địa chỉ nhận sao kê"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-TH-02",
+   "ngayCapNhat": "2026-07-21",
+   "ngayHieuLuc": "2025-10-04"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 58,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-TH-03",
+   "ten": "Đơn đề nghị khóa / mở khóa / cấp lại PIN thẻ",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Thẻ"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "mucDich": "Xử lý các yêu cầu khóa thẻ, mở khóa, cấp lại thẻ hoặc cấp lại PIN.",
+   "tuKhoa": "khóa thẻ, mở khóa thẻ, cấp lại pin, mất thẻ, thay thẻ",
+   "moTa": "Khóa thẻ khẩn cấp có thể thực hiện ngay qua App hoặc tổng đài; đơn này dùng khi xử lý tại quầy.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Số thẻ (4 số cuối)",
+       "Yêu cầu (khóa / mở khóa / cấp lại thẻ / cấp lại PIN)",
+       "Lý do"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-TH-03",
+   "ngayCapNhat": "2026-07-14",
+   "ngayHieuLuc": "2025-09-21"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 101,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-DV-01",
+   "ten": "Phiếu đăng ký dịch vụ ngân hàng điện tử",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Sản phẩm dịch vụ"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "chungTu": [
+    "Phiếu đăng ký dịch vụ"
+   ],
+   "mucDich": "Đăng ký App ngân hàng, SMS Banking, thanh toán hóa đơn tự động, bảo hiểm.",
+   "tuKhoa": "đăng ký dịch vụ, sms banking, internet banking, app, thanh toán hóa đơn, bảo hiểm",
+   "moTa": "Phiếu dùng chung cho các dịch vụ gia tăng gắn với tài khoản thanh toán.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Tài khoản đăng ký",
+       "Dịch vụ đăng ký (App / SMS Banking / thanh toán hóa đơn tự động / khác)",
+       "Số điện thoại nhận thông báo",
+       "Hạn mức giao dịch đề nghị"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-DV-01",
+   "ngayCapNhat": "2026-07-07",
+   "ngayHieuLuc": "2025-09-08"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 44,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-DV-02",
+   "ten": "Phiếu đề nghị hủy / thay đổi dịch vụ",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Sản phẩm dịch vụ"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 1,
+   "chungTu": [
+    "Phiếu đề nghị hủy dịch vụ"
+   ],
+   "mucDich": "Khách hàng hủy hoặc thay đổi thông tin dịch vụ đã đăng ký.",
+   "tuKhoa": "hủy dịch vụ, ngừng dịch vụ, thay đổi dịch vụ, hủy sms",
+   "moTa": "Ghi rõ dịch vụ cần hủy và thời điểm hiệu lực.",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Dịch vụ cần hủy / thay đổi",
+       "Nội dung thay đổi",
+       "Ngày hiệu lực",
+       "Lý do"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết các thông tin kê khai trên là đúng sự thật và chịu trách nhiệm trước pháp luật về các thông tin đã cung cấp."
+   },
+   "id": "BM-DV-02",
+   "ngayCapNhat": "2026-10-28",
+   "ngayHieuLuc": "2025-08-26"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 134,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BM-CT-01",
+   "ten": "Lệnh chuyển tiền quốc tế (cá nhân)",
+   "loai": "Biểu mẫu",
+   "nghiepVu": [
+    "Chuyển tiền"
+   ],
+   "dinhDang": "DOCX",
+   "soTrang": 2,
+   "chungTu": [
+    "Lệnh chuyển tiền"
+   ],
+   "mucDich": "Chuyển tiền ra nước ngoài cho mục đích du học, chữa bệnh, trợ cấp thân nhân, du lịch.",
+   "tuKhoa": "chuyển tiền quốc tế, swift, du học, học phí, trợ cấp thân nhân, ngoại tệ, kiều hối",
+   "moTa": "Thông tin người chuyển, người thụ hưởng, ngân hàng nhận (SWIFT code), số tiền, loại phí (OUR/SHA/BEN).",
+   "noiDung": {
+    "kieu": "form",
+    "phan": [
+     {
+      "tieuDe": "I. THÔNG TIN KHÁCH HÀNG",
+      "truong": [
+       "Họ và tên khách hàng",
+       "Ngày sinh",
+       "Số CCCD/Hộ chiếu",
+       "Ngày cấp / Nơi cấp",
+       "Địa chỉ thường trú",
+       "Số điện thoại",
+       "Email"
+      ]
+     },
+     {
+      "tieuDe": "II. NỘI DUNG ĐỀ NGHỊ",
+      "truong": [
+       "Loại ngoại tệ và số tiền",
+       "Mục đích chuyển tiền",
+       "Người thụ hưởng (họ tên, địa chỉ)",
+       "Số tài khoản / IBAN người thụ hưởng",
+       "Ngân hàng nhận – mã SWIFT",
+       "Phí do ai chịu (OUR / SHA / BEN)",
+       "Nguồn tiền (TK ngoại tệ / mua ngoại tệ)"
+      ]
+     }
+    ],
+    "camKet": "Tôi cam kết mục đích chuyển tiền là hợp pháp và chịu trách nhiệm về tính trung thực của chứng từ cung cấp."
+   },
+   "id": "BM-CT-01",
+   "ngayCapNhat": "2026-10-21",
+   "ngayHieuLuc": "2025-08-13"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 175,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "CTM-01",
+   "ten": "CCCD gắn chip – mẫu hợp lệ và lưu ý kiểm tra",
+   "loai": "Chứng từ mẫu",
+   "nghiepVu": [
+    "Chung"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 2,
+   "chungTu": [
+    "CCCD",
+    "CCCD / Hộ chiếu"
+   ],
+   "mucDich": "Đối chiếu giấy tờ tùy thân khi tiếp nhận mọi nghiệp vụ.",
+   "tuKhoa": "cccd, căn cước, giấy tờ tùy thân, hộ chiếu, chip, kyc, định danh",
+   "moTa": "Các điểm cần kiểm tra: còn hiệu lực, ảnh trùng khớp, quét chip, thông tin khớp với hệ thống.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Kiểm tra bản gốc, còn thời hạn sử dụng.",
+     "Đối chiếu ảnh chân dung với khách hàng.",
+     "Quét chip / NFC để xác thực dữ liệu.",
+     "So khớp họ tên, ngày sinh, số CCCD với thông tin trên hệ thống.",
+     "Lưu bản sao (scan 2 mặt) vào hồ sơ."
+    ]
+   },
+   "id": "CTM-01",
+   "ngayCapNhat": "2026-10-14",
+   "ngayHieuLuc": "2025-07-31"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 92,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "CTM-02",
+   "ten": "Sao kê lương 6 tháng – mẫu hợp lệ",
+   "loai": "Chứng từ mẫu",
+   "nghiepVu": [
+    "Khoản vay",
+    "Thẻ"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 1,
+   "chungTu": [
+    "Sao kê lương 6 tháng"
+   ],
+   "mucDich": "Chứng minh thu nhập ổn định khi vay tín chấp / mở thẻ tín dụng.",
+   "tuKhoa": "sao kê lương, thu nhập, chứng minh thu nhập, bảng lương",
+   "moTa": "Sao kê phải thể hiện nội dung \"lương\" từ đơn vị trả lương, đủ 6 tháng gần nhất, có xác nhận của ngân hàng phát hành.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Đủ 06 tháng liền kề gần nhất.",
+     "Nội dung giao dịch thể hiện rõ \"lương\" / \"salary\".",
+     "Có dấu xác nhận hoặc bản điện tử có mã xác thực.",
+     "Tên chủ tài khoản trùng với khách hàng vay."
+    ]
+   },
+   "id": "CTM-02",
+   "ngayCapNhat": "2026-10-07",
+   "ngayHieuLuc": "2025-07-18"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 41,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "CTM-03",
+   "ten": "Giấy xác nhận tình trạng hôn nhân – mẫu",
+   "loai": "Chứng từ mẫu",
+   "nghiepVu": [
+    "Khoản vay"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 1,
+   "chungTu": [
+    "Giấy xác nhận tình trạng hôn nhân"
+   ],
+   "mucDich": "Xác định tài sản chung / riêng khi vay có tài sản bảo đảm.",
+   "tuKhoa": "tình trạng hôn nhân, độc thân, đăng ký kết hôn, vay mua nhà",
+   "moTa": "Do UBND cấp xã cấp, còn hiệu lực 6 tháng. Đã kết hôn thì nộp giấy chứng nhận đăng ký kết hôn.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Bản gốc hoặc bản sao chứng thực.",
+     "Còn hiệu lực (≤ 6 tháng kể từ ngày cấp).",
+     "Mục đích ghi \"bổ sung hồ sơ vay vốn\" hoặc tương đương."
+    ]
+   },
+   "id": "CTM-03",
+   "ngayCapNhat": "2026-09-30",
+   "ngayHieuLuc": "2025-07-05"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 33,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "CTM-04",
+   "ten": "Xác nhận thông tin cư trú – mẫu",
+   "loai": "Chứng từ mẫu",
+   "nghiepVu": [
+    "Khoản vay"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 1,
+   "chungTu": [
+    "Xác nhận cư trú"
+   ],
+   "mucDich": "Xác minh nơi cư trú của khách hàng vay vốn.",
+   "tuKhoa": "cư trú, xác nhận cư trú, ct07, hộ khẩu, tạm trú",
+   "moTa": "Có thể thay thế bằng thông tin cư trú tra cứu qua ứng dụng định danh điện tử.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Thông tin họ tên, số định danh khớp CCCD.",
+     "Thể hiện nơi thường trú / tạm trú hiện tại.",
+     "Còn hiệu lực theo quy định."
+    ]
+   },
+   "id": "CTM-04",
+   "ngayCapNhat": "2026-09-23",
+   "ngayHieuLuc": "2025-06-22"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 118,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "CTM-05",
+   "ten": "Danh mục chứng từ chứng minh mục đích chuyển tiền",
+   "loai": "Chứng từ mẫu",
+   "nghiepVu": [
+    "Chuyển tiền"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 3,
+   "chungTu": [
+    "Chứng từ chứng minh mục đích",
+    "Giấy tờ người thụ hưởng"
+   ],
+   "mucDich": "Tra cứu chứng từ cần có theo từng mục đích chuyển tiền ra nước ngoài.",
+   "tuKhoa": "chứng từ mục đích, du học, học phí, i-20, thư mời nhập học, chữa bệnh, trợ cấp",
+   "moTa": "Bảng tổng hợp chứng từ theo mục đích: du học, khám chữa bệnh, trợ cấp thân nhân, du lịch, thừa kế.",
+   "noiDung": {
+    "kieu": "table",
+    "cot": [
+     "Mục đích",
+     "Chứng từ cần có"
+    ],
+    "dong": [
+     [
+      "Học phí du học",
+      "Thông báo học phí / Thư mời nhập học (I-20, CoE…), giấy tờ chứng minh quan hệ (nếu chuyển cho con)"
+     ],
+     [
+      "Sinh hoạt phí du học",
+      "Thư nhập học, dự toán chi phí sinh hoạt, visa du học"
+     ],
+     [
+      "Khám chữa bệnh",
+      "Giấy xác nhận / hóa đơn của cơ sở y tế nước ngoài"
+     ],
+     [
+      "Trợ cấp thân nhân",
+      "Giấy tờ chứng minh quan hệ thân nhân, giấy tờ cư trú của người nhận"
+     ],
+     [
+      "Du lịch, công tác",
+      "Vé máy bay, visa, xác nhận đặt phòng / lịch trình"
+     ]
+    ]
+   },
+   "id": "CTM-05",
+   "ngayCapNhat": "2026-09-16",
+   "ngayHieuLuc": "2026-04-05"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 160,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QT-01",
+   "ten": "Quy trình mở tài khoản thanh toán cá nhân",
+   "loai": "Quy trình",
+   "nghiepVu": [
+    "Tài khoản"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 6,
+   "mucDich": "Hướng dẫn các bước tiếp nhận và mở tài khoản cho khách hàng cá nhân.",
+   "tuKhoa": "mở tài khoản, ekyc, cccd, chữ ký, kích hoạt, khách hàng mới",
+   "moTa": "Thời gian xử lý trong ngày. Áp dụng cho cả mở tại quầy và hoàn thiện hồ sơ eKYC.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Tiếp nhận yêu cầu, tư vấn loại tài khoản phù hợp.",
+     "Kiểm tra CCCD (gắn chip, còn hiệu lực), xác thực sinh trắc học.",
+     "Khai báo thông tin khách hàng trên hệ thống (CIF).",
+     "Lấy mẫu chữ ký, khách hàng ký giấy đề nghị kiêm hợp đồng.",
+     "Kích hoạt tài khoản, đăng ký App / SMS Banking.",
+     "Lưu hồ sơ, ghi nhận KPI mở tài khoản."
+    ]
+   },
+   "id": "QT-01",
+   "ngayCapNhat": "2026-09-09",
+   "ngayHieuLuc": "2026-03-23"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 139,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QT-02",
+   "ten": "Quy trình gửi và tất toán tiền gửi tiết kiệm",
+   "loai": "Quy trình",
+   "nghiepVu": [
+    "Tiền gửi"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 5,
+   "mucDich": "Các bước nhận tiền gửi, xử lý đáo hạn, tái tục và tất toán sổ tiết kiệm.",
+   "tuKhoa": "tiết kiệm, gửi tiền, đáo hạn, tái tục, tất toán, lãi suất, rút trước hạn",
+   "moTa": "Tất toán trước hạn áp dụng lãi suất không kỳ hạn. Khi đáo hạn xử lý theo hình thức khách hàng đã đăng ký.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Tư vấn kỳ hạn, lãi suất hiện hành, hình thức đáo hạn.",
+     "Khách hàng điền phiếu gửi tiền, kiểm đếm / nhận chuyển khoản.",
+     "Hạch toán, in sổ / xác nhận tiền gửi điện tử.",
+     "Theo dõi ngày đáo hạn, liên hệ khách hàng trước 3–7 ngày.",
+     "Tất toán: đối chiếu sổ gốc + CCCD, tính lãi, chi trả."
+    ]
+   },
+   "id": "QT-02",
+   "ngayCapNhat": "2026-09-02",
+   "ngayHieuLuc": "2026-03-10"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 147,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QT-03",
+   "ten": "Quy trình cho vay tiêu dùng cá nhân",
+   "loai": "Quy trình",
+   "nghiepVu": [
+    "Khoản vay"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 12,
+   "mucDich": "Từ tiếp nhận nhu cầu đến giải ngân khoản vay tiêu dùng (tín chấp / thế chấp).",
+   "tuKhoa": "vay tiêu dùng, thẩm định, thu nhập, tờ trình, phê duyệt, giải ngân, tín chấp",
+   "moTa": "Gồm thẩm định thu nhập, định giá tài sản (nếu có), lập tờ trình, phê duyệt và giải ngân.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Tiếp nhận nhu cầu, tư vấn sản phẩm vay.",
+     "Thu thập hồ sơ: CCCD, đề nghị vay, HĐLĐ, sao kê lương 6 tháng, xác nhận cư trú.",
+     "Thẩm định khách hàng, tra cứu CIC.",
+     "Định giá tài sản bảo đảm (nếu có).",
+     "Lập tờ trình, trình cấp phê duyệt.",
+     "Ký hợp đồng tín dụng, hợp đồng bảo đảm.",
+     "Giải ngân, theo dõi lịch trả nợ."
+    ]
+   },
+   "id": "QT-03",
+   "ngayCapNhat": "2026-08-26",
+   "ngayHieuLuc": "2026-02-25"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 103,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QT-04",
+   "ten": "Quy trình cho vay mua nhà ở",
+   "loai": "Quy trình",
+   "nghiepVu": [
+    "Khoản vay"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 14,
+   "mucDich": "Hướng dẫn cho vay mua nhà, căn hộ có thế chấp bằng chính tài sản mua.",
+   "tuKhoa": "vay mua nhà, căn hộ, sổ đỏ, định giá, thế chấp, hôn nhân, công chứng",
+   "moTa": "Tỷ lệ cho vay và thời hạn tối đa theo chính sách từng thời kỳ (số liệu trong tài liệu chỉ minh họa).",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Tiếp nhận nhu cầu, kiểm tra pháp lý dự án / tài sản.",
+     "Hồ sơ: CCCD, xác nhận hôn nhân, HĐ mua bán, GCN QSDĐ, chứng minh thu nhập.",
+     "Định giá tài sản, thẩm định khả năng trả nợ.",
+     "Phê duyệt, ký HĐ tín dụng + HĐ thế chấp (công chứng).",
+     "Đăng ký giao dịch bảo đảm.",
+     "Giải ngân cho bên bán, lưu giữ bản gốc giấy tờ tài sản."
+    ]
+   },
+   "id": "QT-04",
+   "ngayCapNhat": "2026-08-19",
+   "ngayHieuLuc": "2026-02-12"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 99,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QT-05",
+   "ten": "Quy trình phát hành thẻ tín dụng",
+   "loai": "Quy trình",
+   "nghiepVu": [
+    "Thẻ"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 7,
+   "mucDich": "Các bước tiếp nhận, chấm điểm và phát hành thẻ tín dụng.",
+   "tuKhoa": "thẻ tín dụng, chấm điểm, hạn mức, phát hành, kích hoạt",
+   "moTa": "Hồ sơ chuyển Trung tâm Thẻ sau khi được phê duyệt hạn mức.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Tư vấn hạng thẻ, quyền lợi, biểu phí.",
+     "Thu thập đơn đề nghị, chứng minh thu nhập.",
+     "Chấm điểm tín dụng, đề xuất hạn mức.",
+     "Phê duyệt và chuyển Trung tâm Thẻ phát hành.",
+     "Bàn giao thẻ, hướng dẫn kích hoạt, đăng ký trích nợ tự động."
+    ]
+   },
+   "id": "QT-05",
+   "ngayCapNhat": "2026-08-12",
+   "ngayHieuLuc": "2026-01-30"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 126,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QT-06",
+   "ten": "Quy trình chuyển tiền quốc tế cho cá nhân",
+   "loai": "Quy trình",
+   "nghiepVu": [
+    "Chuyển tiền"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 8,
+   "mucDich": "Xử lý yêu cầu chuyển tiền ra nước ngoài theo quy định quản lý ngoại hối.",
+   "tuKhoa": "chuyển tiền quốc tế, ngoại hối, swift, du học, chứng từ, mua ngoại tệ",
+   "moTa": "Kiểm tra mục đích hợp lệ và chứng từ đi kèm trước khi lập lệnh chuyển tiền.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Xác định mục đích chuyển tiền, đối chiếu danh mục chứng từ.",
+     "Kiểm tra chứng từ, thông tin người thụ hưởng, mã SWIFT.",
+     "Khách hàng lập lệnh chuyển tiền, mua ngoại tệ (nếu cần).",
+     "Trình kiểm soát / phê duyệt.",
+     "Thực hiện lệnh, gửi điện MT103 cho khách hàng."
+    ]
+   },
+   "id": "QT-06",
+   "ngayCapNhat": "2026-08-05",
+   "ngayHieuLuc": "2026-01-17"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 71,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QT-07",
+   "ten": "Quy trình cung cấp sao kê và xác nhận số dư",
+   "loai": "Quy trình",
+   "nghiepVu": [
+    "Tài khoản"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 3,
+   "mucDich": "Cung cấp sao kê, xác nhận số dư theo yêu cầu khách hàng.",
+   "tuKhoa": "sao kê, xác nhận số dư, visa, chứng minh tài chính",
+   "moTa": "Bản giấy có dấu đỏ; bản điện tử gửi email đã đăng ký.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Tiếp nhận phiếu yêu cầu, xác thực khách hàng.",
+     "Thu phí theo biểu phí.",
+     "Trích xuất sao kê / lập giấy xác nhận.",
+     "Kiểm soát viên ký, đóng dấu.",
+     "Bàn giao cho khách hàng, lưu bản sao."
+    ]
+   },
+   "id": "QT-07",
+   "ngayCapNhat": "2026-07-29",
+   "ngayHieuLuc": "2026-01-04"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 55,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QT-08",
+   "ten": "Quy trình đăng ký / hủy sản phẩm dịch vụ",
+   "loai": "Quy trình",
+   "nghiepVu": [
+    "Sản phẩm dịch vụ"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 3,
+   "mucDich": "Tiếp nhận đăng ký mới, thay đổi hoặc hủy dịch vụ gia tăng.",
+   "tuKhoa": "đăng ký dịch vụ, hủy dịch vụ, bảo hiểm, sms banking, app",
+   "moTa": "Với bảo hiểm cần tư vấn đầy đủ quyền lợi, thời gian cân nhắc 21 ngày.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Tư vấn dịch vụ phù hợp nhu cầu.",
+     "Xác thực khách hàng, nhận phiếu đăng ký / hủy.",
+     "Cập nhật trên hệ thống, kiểm tra hiệu lực.",
+     "Thông báo kết quả cho khách hàng."
+    ]
+   },
+   "id": "QT-08",
+   "ngayCapNhat": "2026-07-22",
+   "ngayHieuLuc": "2025-12-22"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 80,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QD-01",
+   "ten": "Quy định nhận biết khách hàng và phòng chống rửa tiền (KYC/AML)",
+   "loai": "Quy định – chính sách",
+   "nghiepVu": [
+    "Chung"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 20,
+   "mucDich": "Nắm các yêu cầu nhận biết khách hàng, giao dịch đáng ngờ phải báo cáo.",
+   "tuKhoa": "kyc, aml, rửa tiền, nhận biết khách hàng, giao dịch đáng ngờ, giao dịch lớn",
+   "moTa": "Tóm tắt nghĩa vụ của chuyên viên khi tiếp nhận khách hàng và giao dịch giá trị lớn.",
+   "noiDung": {
+    "kieu": "text",
+    "doan": [
+     "Nhận biết khách hàng khi thiết lập quan hệ lần đầu và định kỳ cập nhật thông tin.",
+     "Đánh giá mức độ rủi ro khách hàng (thấp / trung bình / cao).",
+     "Theo dõi, báo cáo giao dịch có giá trị lớn và giao dịch đáng ngờ theo quy định.",
+     "Lưu giữ hồ sơ, chứng từ theo thời hạn quy định."
+    ]
+   },
+   "id": "QD-01",
+   "ngayCapNhat": "2026-07-15",
+   "ngayHieuLuc": "2025-12-09"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 67,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QD-02",
+   "ten": "Chính sách khách hàng ưu tiên",
+   "loai": "Quy định – chính sách",
+   "nghiepVu": [
+    "Chung"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 6,
+   "mucDich": "Tiêu chí xếp hạng và đặc quyền dành cho khách hàng ưu tiên.",
+   "tuKhoa": "khách hàng ưu tiên, priority, đặc quyền, xếp hạng, chăm sóc",
+   "moTa": "Tiêu chí số dư bình quân, quyền lợi miễn phí dịch vụ, chuyên viên quản lý riêng (số liệu minh họa).",
+   "noiDung": {
+    "kieu": "text",
+    "doan": [
+     "Tiêu chí xét: tổng số dư tiền gửi + đầu tư bình quân theo quý.",
+     "Quyền lợi: quầy giao dịch riêng, ưu đãi lãi suất, miễn phí một số dịch vụ.",
+     "Chuyên viên quản lý có trách nhiệm liên hệ chăm sóc định kỳ, dịp sinh nhật, lễ tết."
+    ]
+   },
+   "id": "QD-02",
+   "ngayCapNhat": "2026-07-08",
+   "ngayHieuLuc": "2025-11-26"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 49,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "QD-03",
+   "ten": "Quy định bảo mật thông tin khách hàng",
+   "loai": "Quy định – chính sách",
+   "nghiepVu": [
+    "Chung"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 9,
+   "mucDich": "Nguyên tắc thu thập, lưu trữ, cung cấp thông tin khách hàng.",
+   "tuKhoa": "bảo mật, thông tin khách hàng, dữ liệu cá nhân, cung cấp thông tin",
+   "moTa": "Chỉ cung cấp thông tin khách hàng khi có yêu cầu hợp pháp hoặc được khách hàng đồng ý.",
+   "noiDung": {
+    "kieu": "text",
+    "doan": [
+     "Thông tin khách hàng chỉ được truy cập trong phạm vi công việc được giao.",
+     "Không cung cấp thông tin qua điện thoại khi chưa xác thực khách hàng.",
+     "Không lưu trữ dữ liệu khách hàng trên thiết bị / ứng dụng cá nhân."
+    ]
+   },
+   "id": "QD-03",
+   "ngayCapNhat": "2026-10-29",
+   "ngayHieuLuc": "2025-11-13"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 73,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "HD-01",
+   "ten": "Hướng dẫn tư vấn tái tục tiền gửi khi đáo hạn",
+   "loai": "Hướng dẫn",
+   "nghiepVu": [
+    "Tiền gửi"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 2,
+   "mucDich": "Kịch bản liên hệ khách hàng trước ngày đáo hạn để giữ chân tiền gửi.",
+   "tuKhoa": "tái tục, đáo hạn, giữ chân khách hàng, kịch bản gọi điện, chăm sóc",
+   "moTa": "Gợi ý thời điểm liên hệ, nội dung trao đổi và các sản phẩm có thể bán chéo.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "Liên hệ trước ngày đáo hạn 3–7 ngày.",
+     "Thông báo lãi suất hiện hành, so sánh các kỳ hạn.",
+     "Hỏi nhu cầu sử dụng vốn, đề xuất kỳ hạn phù hợp.",
+     "Giới thiệu sản phẩm bảo hiểm / thẻ tín dụng nếu phù hợp.",
+     "Ghi chú kết quả cuộc gọi vào hệ thống."
+    ]
+   },
+   "id": "HD-01",
+   "ngayCapNhat": "2026-10-22",
+   "ngayHieuLuc": "2025-10-31"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 62,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "HD-02",
+   "ten": "Hướng dẫn kiểm tra hồ sơ vay trước khi trình phê duyệt",
+   "loai": "Hướng dẫn",
+   "nghiepVu": [
+    "Khoản vay"
+   ],
+   "dinhDang": "PDF",
+   "soTrang": 2,
+   "mucDich": "Checklist giúp hạn chế hồ sơ bị trả về bổ sung.",
+   "tuKhoa": "checklist hồ sơ vay, kiểm tra hồ sơ, bổ sung hồ sơ, trình phê duyệt",
+   "moTa": "Danh sách các lỗi thường gặp: chứng từ hết hiệu lực, thiếu chữ ký, sao kê không đủ kỳ.",
+   "noiDung": {
+    "kieu": "steps",
+    "buoc": [
+     "CCCD còn hiệu lực, khớp thông tin hệ thống.",
+     "Đơn đề nghị vay đủ chữ ký khách hàng (và người đồng vay).",
+     "Chứng minh thu nhập đủ 6 tháng, khớp mức thu nhập kê khai.",
+     "Giấy tờ tài sản bảo đảm là bản gốc / sao y hợp lệ.",
+     "Tờ trình đầy đủ ý kiến đề xuất."
+    ]
+   },
+   "id": "HD-02",
+   "ngayCapNhat": "2026-10-15",
+   "ngayHieuLuc": "2025-10-18"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 190,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BP-01",
+   "ten": "Biểu lãi suất tiền gửi tiết kiệm cá nhân",
+   "loai": "Biểu phí – lãi suất",
+   "nghiepVu": [
+    "Tiền gửi"
+   ],
+   "dinhDang": "XLSX",
+   "soTrang": 1,
+   "capNhat": 3,
+   "mucDich": "Tra cứu lãi suất theo kỳ hạn khi tư vấn gửi tiết kiệm.",
+   "tuKhoa": "lãi suất tiết kiệm, lãi suất tiền gửi, kỳ hạn, biểu lãi suất",
+   "moTa": "Lãi suất áp dụng cho tiền gửi VND, lĩnh lãi cuối kỳ (số liệu minh họa).",
+   "noiDung": {
+    "kieu": "table",
+    "cot": [
+     "Kỳ hạn",
+     "Lãi suất (%/năm)"
+    ],
+    "dong": [
+     [
+      "Không kỳ hạn",
+      "0,1"
+     ],
+     [
+      "1 tháng",
+      "3,5"
+     ],
+     [
+      "3 tháng",
+      "3,8"
+     ],
+     [
+      "6 tháng",
+      "4,9"
+     ],
+     [
+      "12 tháng",
+      "5,4"
+     ],
+     [
+      "13 tháng",
+      "5,6"
+     ],
+     [
+      "24 tháng",
+      "5,8"
+     ]
+    ],
+    "ghiChu": "Số liệu minh họa phục vụ demo, không phải lãi suất thực tế."
+   },
+   "id": "BP-01",
+   "ngayCapNhat": "2026-10-31",
+   "ngayHieuLuc": "2025-10-18"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 84,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BP-02",
+   "ten": "Biểu phí dịch vụ thẻ",
+   "loai": "Biểu phí – lãi suất",
+   "nghiepVu": [
+    "Thẻ"
+   ],
+   "dinhDang": "XLSX",
+   "soTrang": 1,
+   "mucDich": "Tra cứu phí phát hành, phí thường niên, phí cấp lại thẻ.",
+   "tuKhoa": "phí thẻ, phí thường niên, phí phát hành, phí cấp lại",
+   "moTa": "Áp dụng cho thẻ ghi nợ và thẻ tín dụng cá nhân (số liệu minh họa).",
+   "noiDung": {
+    "kieu": "table",
+    "cot": [
+     "Loại phí",
+     "Thẻ ghi nợ",
+     "Thẻ tín dụng"
+    ],
+    "dong": [
+     [
+      "Phí phát hành",
+      "Miễn phí",
+      "Miễn phí"
+     ],
+     [
+      "Phí thường niên",
+      "60.000 ₫",
+      "300.000 – 1.500.000 ₫"
+     ],
+     [
+      "Phí cấp lại thẻ",
+      "50.000 ₫",
+      "100.000 ₫"
+     ],
+     [
+      "Phí cấp lại PIN",
+      "20.000 ₫",
+      "30.000 ₫"
+     ]
+    ],
+    "ghiChu": "Số liệu minh họa."
+   },
+   "id": "BP-02",
+   "ngayCapNhat": "2026-10-08",
+   "ngayHieuLuc": "2025-10-05"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 77,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BP-03",
+   "ten": "Biểu phí chuyển tiền quốc tế",
+   "loai": "Biểu phí – lãi suất",
+   "nghiepVu": [
+    "Chuyển tiền"
+   ],
+   "dinhDang": "XLSX",
+   "soTrang": 1,
+   "mucDich": "Báo phí cho khách hàng trước khi lập lệnh chuyển tiền.",
+   "tuKhoa": "phí chuyển tiền, phí swift, our sha ben, điện phí",
+   "moTa": "Phí theo % giá trị chuyển, tối thiểu / tối đa, kèm điện phí (số liệu minh họa).",
+   "noiDung": {
+    "kieu": "table",
+    "cot": [
+     "Khoản phí",
+     "Mức phí"
+    ],
+    "dong": [
+     [
+      "Phí chuyển tiền",
+      "0,2% (tối thiểu 5 USD, tối đa 200 USD)"
+     ],
+     [
+      "Điện phí SWIFT",
+      "5 USD / điện"
+     ],
+     [
+      "Phí OUR (người chuyển chịu phí NH nước ngoài)",
+      "Theo thực tế, tạm thu 25 USD"
+     ],
+     [
+      "Tra soát, sửa điện",
+      "10 USD / lần"
+     ]
+    ],
+    "ghiChu": "Số liệu minh họa."
+   },
+   "id": "BP-03",
+   "ngayCapNhat": "2026-10-01",
+   "ngayHieuLuc": "2025-09-22"
+  },
+  {
+   "phienBan": "1.0",
+   "luotXem": 115,
+   "yeuThich": false,
+   "nguon": "Hệ thống",
+   "kichThuoc": null,
+   "ma": "BP-04",
+   "ten": "Biểu lãi suất cho vay cá nhân",
+   "loai": "Biểu phí – lãi suất",
+   "nghiepVu": [
+    "Khoản vay"
+   ],
+   "dinhDang": "XLSX",
+   "soTrang": 1,
+   "capNhat": 10,
+   "mucDich": "Tham khảo lãi suất ưu đãi và biên độ khi tư vấn khoản vay.",
+   "tuKhoa": "lãi suất vay, lãi suất cho vay, ưu đãi, biên độ, vay mua nhà, vay tiêu dùng",
+   "moTa": "Lãi suất ưu đãi giai đoạn đầu và biên độ sau ưu đãi theo sản phẩm (số liệu minh họa).",
+   "noiDung": {
+    "kieu": "table",
+    "cot": [
+     "Sản phẩm",
+     "Lãi suất ưu đãi",
+     "Thời gian ưu đãi",
+     "Biên độ sau ưu đãi"
+    ],
+    "dong": [
+     [
+      "Vay mua nhà",
+      "7,8%/năm",
+      "12 tháng",
+      "+3,5%"
+     ],
+     [
+      "Vay mua ô tô",
+      "8,5%/năm",
+      "6 tháng",
+      "+3,8%"
+     ],
+     [
+      "Vay tiêu dùng có TSBĐ",
+      "9,5%/năm",
+      "6 tháng",
+      "+4,0%"
+     ],
+     [
+      "Vay tiêu dùng tín chấp",
+      "14%/năm",
+      "—",
+      "Cố định"
+     ]
+    ],
+    "ghiChu": "Số liệu minh họa."
+   },
+   "id": "BP-04",
+   "ngayCapNhat": "2026-10-24",
+   "ngayHieuLuc": "2025-09-22"
+  }
+ ],
+ "_generatedDate": "2026-11-03"
+}

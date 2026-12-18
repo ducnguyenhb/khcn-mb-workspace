@@ -1,0 +1,15 @@
+{% load static khcn %}
+<aside class="sidebar" id="sidebar">
+  <div class="brand">
+    <img class="brand-img" src="{% static 'img/mb-logo-white.png' %}" alt="MB - Ngân hàng TMCP Quân đội">
+    <div class="brand-text"><b>KHCN Workspace</b><small>Hệ thống hỗ trợ chuyên viên KHCN</small></div>
+  </div>
+  <nav class="nav">
+    {% for n in nav %}
+      {% if n.group %}<div class="nav-group">{{ n.group }}</div>
+      {% else %}<a href="{% url n.url %}" class="{% if n.key == active %}active{% endif %}">{% icon n.icon %}<span>{{ n.text }}</span>{% if n.badge %}<span class="count" data-badge="{{ n.badge }}"{% if not n.count %} hidden{% endif %}>{{ n.count }}</span>{% endif %}</a>
+      {% endif %}
+    {% endfor %}
+  </nav>
+  <div class="sidebar-foot">Dữ liệu giả lập phục vụ khóa luận<br><a href="#" id="resetData" style="color:#93a5d6">↺ Khôi phục dữ liệu demo</a></div>
+</aside>

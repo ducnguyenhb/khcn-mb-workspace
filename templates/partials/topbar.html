@@ -1,0 +1,11 @@
+{% load khcn %}
+<header class="topbar" id="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Mở menu">{% icon "menu" %}</button>
+  <div class="global-search">{% icon "search" %}<input id="gSearch" placeholder="Tìm khách hàng, mã KH, SĐT, nghiệp vụ…" autocomplete="off"><div class="search-results" id="gResults"></div></div>
+  <div class="topbar-right">
+    <span class="muted small" id="todayLbl"></span>
+    <a class="bell" href="{% url 'core:canh_bao' %}" title="Cảnh báo">{% icon "bell" 22 %}<span class="dot" data-badge="canhBao"{% if not badges.canhBao %} hidden{% endif %}>{{ badges.canhBao }}</span></a>
+    <div class="user-chip"><div class="avatar">{{ app_user.hoTen|initials }}</div><div class="who"><b>{{ app_user.hoTen }}</b><small>{{ app_user.capDo }}</small></div></div>
+    <a class="btn btn-ghost btn-sm" href="{% url 'accounts:logout' %}" title="Đăng xuất">{% icon "logout" %}</a>
+  </div>
+</header>

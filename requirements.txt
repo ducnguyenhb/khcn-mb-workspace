@@ -1,0 +1,4 @@
+# Python >= 3.10
+Django>=5.2,<6.0          # Web framework: Backend, REST API, Django Templates, ORM, Admin (CSDL SQLite có sẵn trong Python)
+scikit-learn>=1.3         # AI/ML: hồi quy tuyến tính (dự báo KPI), TF-IDF (tra cứu tài liệu)
+numpy>=1.24

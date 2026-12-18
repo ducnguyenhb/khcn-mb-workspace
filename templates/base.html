@@ -1,0 +1,39 @@
+{% load static khcn %}<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}{{ page_title }}{% endblock %} | MB KHCN Workspace</title>
+  <link rel="icon" type="image/png" href="{% static 'img/favicon.png' %}">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body data-page="{{ active }}">
+  <div class="app">
+    {% include "partials/sidebar.html" %}
+    <div class="main">
+      {% include "partials/topbar.html" %}
+      <main class="content">
+        <div class="page-head">
+          <div><h1 id="pageTitle">{{ page_title }}</h1><p id="pageSub">{{ page_sub }}</p></div>
+          <div class="flex wrap" id="pageActions"></div>
+        </div>
+        <div id="page">{% block content %}<div class="card"><div class="card-body muted small">Đang tải dữ liệu…</div></div>{% endblock %}</div>
+      </main>
+    </div>
+  </div>
+
+  {# Dữ liệu do Django (server) cung cấp cho JavaScript: người dùng hiện tại, danh mục nghiệp vụ #}
+  {{ app_user|json_script:"app-user" }}
+  {{ js_globals|json_script:"js-globals" }}
+  <script>
+    window.APP_USER = JSON.parse(document.getElementById('app-user').textContent);
+    const { DANH_MUC, LOAI_TAI_LIEU, NHOM_NGHIEP_VU_TL } = JSON.parse(document.getElementById('js-globals').textContent);
+  </script>
+  <script src="{% static 'js/utils.js' %}"></script>
+  <script src="{% static 'js/api.js' %}"></script>
+  <script src="{% static 'js/ai.js' %}"></script>
+  <script src="{% static 'js/layout.js' %}"></script>
+  <script src="{% static 'js/forms.js' %}"></script>
+  {% block page_script %}{% endblock %}
+</body>
+</html>
